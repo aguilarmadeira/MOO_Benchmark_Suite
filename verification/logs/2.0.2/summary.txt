@@ -1,0 +1,2 @@
+CROSS_check_c: exit 0
+RESULT: 1 verifiers, 0 unexpected failure(s), 0 declared failure(s)

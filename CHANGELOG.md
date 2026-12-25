@@ -1,5 +1,15 @@
 # Changelog
 
+## 2.0.2 (2026-12-25)
+
+One function changes, WFG1 (7 instances). The other 230 wrappers are identical to those of 2.0.1. The reference fronts and their certification are unchanged.
+
+- **WFG1**: a distance variable with |y_i − 0.35| ≤ 4 eps (y_i = z_i/(2i)) is taken to be at its optimum. Before, the front was reached only at one floating-point value of each continuous distance variable. At the values next to it, the power of 0.02 in the definition raised the objectives by about 0.1 or more: with the positions at 0 and the four distance variables one unit in the last place above the optimum, `wfg1_c_8D` returned (0.38, 0.38, 6.38) instead of (0, 0, 6). Farther than 4 eps the values are the same as in 2.0.1. In D, K and DK no value changes. MOO_Prob_Matlab 1.1.1 uses the same tolerance.
+- **README**: new note on the sensitivity at the distance optimum (WFG1, DTLZ5, DTLZ5n2, ZDT6). The note on WFG1 in MOO_Prob_Matlab now names release 1.1.1, which completes the correction of 1.1.0.
+- `docs/FRONTS_AND_WFG_AUDIT.md`, section 14, and the `provenance` of WFG1 in `catalogue.csv`: same corrections.
+- `verification/logs/2.0.2/`: checks of this release.
+- `CITATION.cff` (version 2.0.2) and the README give the DOI of all versions. `LICENSE-docs` (title) and `SHA256SUMS` updated.
+
 ## 2.0.1 (2026-12-25)
 
 The values of all 237 functions, the reference fronts (`reference_fronts/<instance>_front.csv`), their certification and the atlas are unchanged. In the wrappers (`core/`) only the suite name and comments changed (last items).

@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this collection, please cite it as below."
-title: "MOO Benchmark Suite v2.0.1: mixed-variable multiobjective benchmark problems with Pareto reference sets and verification tools"
-version: 2.0.1
+title: "MOO Benchmark Suite v2.0.2: mixed-variable multiobjective benchmark problems with Pareto reference sets and verification tools"
+version: 2.0.2
 type: software
 license:
   - MIT
@@ -18,7 +18,7 @@ keywords:
   - benchmark
   - Pareto front
   - derivative-free optimization
-doi: "10.5281/zenodo.25631755"
+doi: "10.5281/zenodo.25631754"
 date-released: "2026-12-25"
 references:
   - type: software

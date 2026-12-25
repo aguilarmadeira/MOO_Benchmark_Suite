@@ -1,4 +1,4 @@
-# MOO Benchmark Suite v2.0.1
+# MOO Benchmark Suite v2.0.2
 
 **237 mixed-variable multiobjective benchmark problems with Pareto reference sets and verification tools** (MATLAB/Octave).
 
@@ -23,6 +23,8 @@ F  = PB.func_idx(PB.x0_idx);    % column vector of PB.nobj objectives
 - **Example:** `run_example.m` runs a minimal study with a fixed protocol: start, budget 100(n+1), normalisation by the reference front, IGD+ and hypervolume.
 
 Release 2.0.1 adds indicator references for DTLZ4 and DTLZ4n2, an exact hypervolume for any number of objectives in `run_example.m`, a safe default log folder for the verification runner, and corrections of the texts (names of DTLZ5 and DTLZ6, distance optimum on the bounds, comments of the wrappers, errata of the atlas). The function values and the reference fronts are unchanged; see `CHANGELOG.md`.
+
+Release 2.0.2 changes one function, WFG1 (7 instances): a distance variable within rounding error of its optimum is taken to be at the optimum. The reference fronts are unchanged. All other instances return the same values as in 2.0.0 and 2.0.1.
 
 Each instance is F(T(z)). F is the original problem, embedded in the wrapper. T is a coordinate-wise strictly increasing piecewise-affine bijection, built so that the centre of the box is not Pareto optimal.
 
@@ -92,7 +94,7 @@ bash verification/run_verification.sh [log dir]
 
 This requires Octave, Python 3, numpy, scipy and mpmath. Every script must exit with 0. The runner prints a summary line and exits with 1 if any script fails. Without a log dir, the logs go to a new temporary folder whose path is printed (since 2.0.1; before, the default overwrote `verification/logs/`). A second argument selects families, for example `bash verification/run_verification.sh /tmp/logs "WFG2 INDICATOR"`.
 
-The logs of the validation of release 2.0.0 are in `verification/logs/`; those of the checks added in 2.0.1 are in `verification/logs/2.0.1/`.
+The logs of the validation of release 2.0.0 are in `verification/logs/`; those of the checks added in 2.0.1 are in `verification/logs/2.0.1/`, and those of the changes of 2.0.2 in `verification/logs/2.0.2/`.
 
 ## Notes
 
@@ -105,7 +107,11 @@ The logs of the validation of release 2.0.0 are in `verification/logs/`; those o
 
   The DTLZ5 of [3], with g = sum of (x_i − 0.5)², is not in the suite.
 - **Distance optimum on the lower bound.** In 8 base problems (ZDT1, ZDT2, ZDT3, ZDT6, DTLZ5, DTLZ5n2, DTLZ6 and DTLZ6n2) every distance variable is optimal at its lower bound, x_i = 0. The transformation T keeps the bounds fixed, so in the instances the optimum is also at the lower bound of a continuous variable, at the label 1 of a discrete variable, and at the label of the first grid node of a categorical variable. A solver that projects or samples points onto the bounds can therefore reach g = min g without a search. Read good results on these 54 instances with this in mind, and do not draw conclusions from them alone. In the other 27 base problems no variable has its optimum fixed at a bound.
-- The WFG2, WFG3, WFG6 and WFG9 wrappers use the `r_nonsep` index of the original AMPL models (each element compared with the next one, cyclically). Release 1.0.0 of MOO_Prob_Matlab compared each element with itself, and its WFG1 returned complex values exactly at the distance optimum; its release 1.1.0 corrects both.
+- The WFG2, WFG3, WFG6 and WFG9 wrappers use the `r_nonsep` index of the original AMPL models (each element compared with the next one, cyclically). Release 1.0.0 of MOO_Prob_Matlab compared each element with itself, and its WFG1 returned complex values exactly at the distance optimum. Its release 1.1.0 corrects `r_nonsep`, and its release 1.1.1 corrects WFG1 completely (1.1.0 returned real values, but off the front).
+- **Sensitivity at the distance optimum.** In four base problems the definition makes the objectives rise steeply next to the optimum, so a very small distance to it is visible in the results. This is a property of the problems, not a rounding error of the wrappers.
+  - WFG1 (exponent 0.02): one distance variable at |y_i − 0.35| = 1e-15 raises every objective by 0.10 to 0.16. Since 2.0.2 the wrappers treat |y_i − 0.35| ≤ 4 eps (8.9e-16) as the optimum, because 0.35 of the interval is not always a floating-point number.
+  - DTLZ5 and DTLZ5n2 (exponent 0.1): one distance variable at 1e-16 instead of 0 raises g by 0.025.
+  - ZDT6 (exponent 0.25): one distance variable at 1e-16 instead of 0 raises g by 5e-4. In DTLZ5, DTLZ5n2 and ZDT6 the optimum is the bound 0, which is represented exactly, so no tolerance is needed.
 - MOO_Prob_Matlab is a separate repository with its own releases. "Version 1", "MOO v1" and "v1 of the collection", in the comments of the wrappers, in the catalogue and in the atlas, mean its release 1.0.0.
 - **Errata of the atlas.** The PDF in `docs/` is that of 2.0.0. Four statements in it are inexact:
   - Section 1, Construction: T maps a grid node to an interior distance optimum in all problems except WFG8, where that optimum depends on the position variables, and WFG9, where it is not on the grid.
@@ -118,7 +124,7 @@ The logs of the validation of release 2.0.0 are in `verification/logs/`; those o
 
 - **Code** (the wrappers in `core/`, `run_example.m` and the scripts in `verification/`): MIT licence, see `LICENSE`.
 - **Documentation and data** (`docs/`, this README, `catalogue.csv`, `reference_fronts/`, `verification/logs/`): CC BY 4.0, see `LICENSE-docs`.
-- `CITATION.cff` gives the citation of this version, DOI [10.5281/zenodo.25631755](https://doi.org/10.5281/zenodo.25631755). The atlas in `docs/` is that of 2.0.0, unchanged in 2.0.1 (it does not describe the indicator references; see its errata in Notes).
+- `CITATION.cff` gives the citation of this version. DOI of all versions: [10.5281/zenodo.25631754](https://doi.org/10.5281/zenodo.25631754). The atlas in `docs/` is that of 2.0.0, unchanged since (it does not describe the indicator references; see its errata in Notes).
 - The problem formulations follow the models of the DMS test collection [1]; credit for the base problems goes to their original authors (below).
 
 The base problems are due to their original authors. The formulations are those of the test collection of [1]. When you use an instance, please also cite the source of its base problem:

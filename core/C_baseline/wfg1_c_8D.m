@@ -175,6 +175,11 @@ for i = 1:n
         t1(i) = y(i);
     else
         t1(i) = abs(z(i) - 0.35*zmax(i))/(zmax(i)*abs(floor(0.35-y(i))+0.35));   % = |y-0.35|/|floor(0.35-y)+0.35| evaluated so that z = 0.35*zmax gives exactly 0 (MOO v1: no double z gives y = 0.35 when zmax = 12)
+        % Suite 2.0.2: within 4*eps of 0.35, y(i) is taken to be at the optimum. The power 0.02 below turns an
+        % error of 1e-16 into 0.48, so a value next to the optimum would be far from the front.
+        if abs(y(i) - 0.35) <= 4*eps
+            t1(i) = 0;
+        end
     end
 end
 
