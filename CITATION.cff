@@ -1,0 +1,48 @@
+cff-version: 1.2.0
+message: "If you use this collection, please cite it as below."
+title: "MOO Benchmark Suite v2.0.1: mixed-variable multiobjective benchmark problems with Pareto reference sets and verification tools"
+version: 2.0.1
+type: software
+license:
+  - MIT
+  - CC-BY-4.0
+repository-code: "https://github.com/aguilarmadeira/MOO_Benchmark_Suite"
+authors:
+  - family-names: Madeira
+    given-names: José Firmino Aguilar
+    orcid: "https://orcid.org/0000-0001-9523-3808"
+    affiliation: "ISEL – Instituto Superior de Engenharia de Lisboa; IDMEC, Instituto Superior Técnico, Universidade de Lisboa"
+keywords:
+  - multiobjective optimization
+  - mixed-variable optimization
+  - benchmark
+  - Pareto front
+  - derivative-free optimization
+doi: "10.5281/zenodo.25631755"
+date-released: "2026-12-25"
+references:
+  - type: software
+    title: "MOO_Prob_Matlab"
+    authors:
+      - family-names: Madeira
+        given-names: José Firmino Aguilar
+    doi: "10.5281/zenodo.20783713"
+    url: "https://github.com/aguilarmadeira/MOO_Prob_Matlab"
+  - type: article
+    title: "Direct multisearch for multiobjective optimization"
+    authors:
+      - family-names: Custódio
+        given-names: A. L.
+      - family-names: Madeira
+        given-names: J. F. A.
+      - family-names: Vaz
+        given-names: A. I. F.
+      - family-names: Vicente
+        given-names: L. N.
+    journal: "SIAM Journal on Optimization"
+    volume: 21
+    issue: 3
+    start: 1109
+    end: 1140
+    year: 2011
+    doi: "10.1137/10079731X"

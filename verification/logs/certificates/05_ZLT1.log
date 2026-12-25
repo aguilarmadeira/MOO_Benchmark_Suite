@@ -1,0 +1,10 @@
+zlt1_c_10D         analytic   front  5151 reproduced 1 (6.1e-16)  center_excluded_certified  sampling 0  x0 1  dim 1
+zlt1_cd_10D        analytic   front  5203 reproduced 1 (4.4e-16)  center_excluded_certified  sampling 0  x0 1  dim 1
+zlt1_cdk_10D       analytic   front  4057 reproduced 1 (4.4e-16)  center_excluded_certified  sampling 0  x0 1  dim 1
+zlt1_ck_10D        analytic   front  5203 reproduced 1 (4.4e-16)  center_excluded_certified  sampling 0  x0 1  dim 1
+zlt1_d_10D         enumerated front    31 reproduced 1 (0.0e+00)  center_excluded_certified  sampling 0  x0 1  dim 1
+zlt1_dk_10D        enumerated front    31 reproduced 1 (0.0e+00)  center_excluded_certified  sampling 0  x0 1  dim 1
+zlt1_k_10D         enumerated front    31 reproduced 1 (0.0e+00)  center_excluded_certified  sampling 0  x0 1  dim 1
+
+7 instances, 0 with a failed check, 0 duplicated fingerprints
+exit code: 0

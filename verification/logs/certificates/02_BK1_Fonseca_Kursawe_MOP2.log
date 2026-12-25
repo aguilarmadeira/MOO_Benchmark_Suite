@@ -1,0 +1,29 @@
+bk1_c_2D           analytic   front  2001 reproduced 1 (4.7e-15)  center_excluded_certified  sampling 0  x0 1  dim 1
+bk1_cd_2D          analytic   front   597 reproduced 1 (2.3e-15)  center_excluded_certified  sampling 0  x0 1  dim 1
+bk1_ck_2D          analytic   front   597 reproduced 1 (2.3e-15)  center_excluded_certified  sampling 0  x0 1  dim 1
+bk1_d_2D           enumerated front   368 reproduced 1 (2.0e-15)  center_excluded_certified  sampling 0  x0 1  dim 1
+bk1_dk_2D          enumerated front   368 reproduced 1 (2.0e-15)  center_excluded_certified  sampling 0  x0 1  dim 1
+bk1_k_2D           enumerated front   368 reproduced 1 (2.0e-15)  center_excluded_certified  sampling 0  x0 1  dim 1
+fonseca_c_2D       analytic   front  2001 reproduced 1 (8.0e-16)  center_excluded_certified  sampling 0  x0 1  dim 1
+fonseca_cd_2D      analytic   front   594 reproduced 1 (7.2e-16)  center_excluded_certified  sampling 0  x0 1  dim 1
+fonseca_ck_2D      analytic   front   594 reproduced 1 (7.2e-16)  center_excluded_certified  sampling 0  x0 1  dim 1
+fonseca_d_2D       enumerated front   245 reproduced 1 (4.4e-16)  center_excluded_certified  sampling 0  x0 1  dim 1
+fonseca_dk_2D      enumerated front   245 reproduced 1 (4.4e-16)  center_excluded_certified  sampling 0  x0 1  dim 1
+fonseca_k_2D       enumerated front   245 reproduced 1 (4.4e-16)  center_excluded_certified  sampling 0  x0 1  dim 1
+kursawe_c_3D       numerical  front  4013 reproduced 1 (4.4e-16)  center_excluded_certified  sampling 0  x0 1  dim 1
+kursawe_cd_3D      numerical  front  4788 reproduced 1 (6.9e-15)  center_excluded_certified  sampling 0  x0 1  dim 1
+kursawe_cdk_3D     numerical  front 12329 reproduced 1 (7.7e-15)  center_excluded_certified  sampling 0  x0 1  dim 1
+kursawe_ck_3D      numerical  front  4788 reproduced 1 (6.9e-15)  center_excluded_certified  sampling 0  x0 1  dim 1
+kursawe_d_3D       enumerated front    12 reproduced 1 (5.8e-13)  center_excluded_certified  sampling 0  x0 1  dim 1
+kursawe_dk_3D      enumerated front    12 reproduced 1 (5.8e-13)  center_excluded_certified  sampling 0  x0 1  dim 1
+kursawe_k_3D       enumerated front    12 reproduced 1 (5.8e-13)  center_excluded_certified  sampling 0  x0 1  dim 1
+mop2_c_4D          analytic   front  2001 reproduced 1 (8.9e-16)  center_excluded_certified  sampling 0  x0 1  dim 1
+mop2_cd_4D         analytic   front   597 reproduced 1 (6.7e-16)  center_excluded_certified  sampling 0  x0 1  dim 1
+mop2_cdk_4D        analytic   front   599 reproduced 1 (7.8e-16)  center_excluded_certified  sampling 0  x0 1  dim 1
+mop2_ck_4D         analytic   front   597 reproduced 1 (6.7e-16)  center_excluded_certified  sampling 0  x0 1  dim 1
+mop2_d_4D          enumerated front    69 reproduced 1 (3.3e-16)  center_excluded_certified  sampling 0  x0 1  dim 1
+mop2_dk_4D         enumerated front    69 reproduced 1 (3.3e-16)  center_excluded_certified  sampling 0  x0 1  dim 1
+mop2_k_4D          enumerated front    69 reproduced 1 (3.3e-16)  center_excluded_certified  sampling 0  x0 1  dim 1
+
+26 instances, 0 with a failed check, 0 duplicated fingerprints
+exit code: 0

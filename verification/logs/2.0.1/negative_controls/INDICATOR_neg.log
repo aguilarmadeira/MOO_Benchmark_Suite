@@ -1,0 +1,15 @@
+dtlz4_c_12D: 1667 vectors (stored 22651); max |sum f^2 - 1| = 2.0e-03; indicator dominated by stored: 0; stored dominated by indicator: 0; max distance stored -> indicator 0.0198; equals the rebuilt file: False -> FAIL
+dtlz4_cd_12D: 804 vectors (stored 5101); max |sum f^2 - 1| = 2.2e-16; indicator dominated by stored: 0; stored dominated by indicator: 0; max distance stored -> indicator 0.0038; equals the rebuilt file: True -> OK
+dtlz4_cdk_12D: 804 vectors (stored 3901); max |sum f^2 - 1| = 2.2e-16; indicator dominated by stored: 0; stored dominated by indicator: 0; max distance stored -> indicator 0.0038; equals the rebuilt file: True -> OK
+dtlz4_ck_12D: 804 vectors (stored 5101); max |sum f^2 - 1| = 2.2e-16; indicator dominated by stored: 0; stored dominated by indicator: 0; max distance stored -> indicator 0.0038; equals the rebuilt file: True -> OK
+dtlz4_d_12D: 6 vectors (stored 73); max |sum f^2 - 1| = 0.0e+00; indicator dominated by stored: 0; stored dominated by indicator: 0; max distance stored -> indicator 1.4142; equals the nondominated part of the stored front: False -> FAIL
+dtlz4_dk_12D: 7 vectors (stored 73); max |sum f^2 - 1| = 0.0e+00; indicator dominated by stored: 0; stored dominated by indicator: 0; max distance stored -> indicator 0.0000; equals the nondominated part of the stored front: True -> OK
+dtlz4_k_12D: 7 vectors (stored 73); max |sum f^2 - 1| = 0.0e+00; indicator dominated by stored: 0; stored dominated by indicator: 0; max distance stored -> indicator 0.0000; equals the nondominated part of the stored front: True -> OK
+dtlz4n2_c_2D: 201 vectors (stored 2001); max |sum f^2 - 1| = 2.2e-16; indicator dominated by stored: 0; stored dominated by indicator: 0; max distance stored -> indicator 0.0039; equals the rebuilt file: True -> OK
+dtlz4n2_cd_2D: 201 vectors (stored 2001); max |sum f^2 - 1| = 2.2e-16; indicator dominated by stored: 0; stored dominated by indicator: 0; max distance stored -> indicator 0.0039; equals the rebuilt file: True -> OK
+dtlz4n2_ck_2D: 201 vectors (stored 2001); max |sum f^2 - 1| = 2.2e-16; indicator dominated by stored: 0; stored dominated by indicator: 0; max distance stored -> indicator 0.0039; equals the rebuilt file: True -> OK
+dtlz4n2_d_2D: 27 vectors (stored 151); max |sum f^2 - 1| = 1.1e-16; indicator dominated by stored: 0; stored dominated by indicator: 0; max distance stored -> indicator 0.0000; equals the nondominated part of the stored front: True -> OK
+dtlz4n2_dk_2D: 27 vectors (stored 151); max |sum f^2 - 1| = 1.1e-16; indicator dominated by stored: 0; stored dominated by indicator: 0; max distance stored -> indicator 0.0000; equals the nondominated part of the stored front: True -> OK
+dtlz4n2_k_2D: 27 vectors (stored 151); max |sum f^2 - 1| = 1.1e-16; indicator dominated by stored: 0; stored dominated by indicator: 0; max distance stored -> indicator 0.0000; equals the nondominated part of the stored front: True -> OK
+RESULT: 13 indicator references, 2 failure(s)
+exit code: 1

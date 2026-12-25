@@ -1,0 +1,28 @@
+WFG2_indep: exit 0
+WFG3_enum: exit 0
+WFG3_indep: exit 0
+WFG3_characterization: exit 0
+WFG4_enum: exit 0
+WFG4_indep: exit 0
+WFG5_enum: exit 0
+WFG5_indep: exit 0
+WFG6_enum: exit 0
+WFG6_indep: exit 0
+WFG7_export: exit 0
+WFG7_indep_cont: exit 0
+WFG7_indep_finite: exit 0
+WFG7_jmadeira_public: exit 0
+WFG7_jmadeira_math: exit 0
+WFG7_jmadeira_witness: exit 0
+RESULT: 16 verifiers, 0 unexpected failure(s), 0 declared failure(s)
+WFG8_export: exit 0
+WFG8_indep_cont: exit 0
+WFG8_indep_finite: exit 0
+WFG8_check_mixed: exit 0
+WFG9_export: exit 0
+WFG9_indep_cont: exit 0
+WFG9_indep_finite: exit 0
+WFG9_check_mixed: exit 0
+RESULT: 8 verifiers, 0 unexpected failure(s), 0 declared failure(s)
+CROSS_check_c: exit 0
+RESULT: 1 verifiers, 0 unexpected failure(s), 0 declared failure(s)

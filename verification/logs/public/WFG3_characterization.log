@@ -1,0 +1,13 @@
+Reduced rational grid: 2197 points
+  Points satisfying the characterization: 217
+  Other points with exact feasible dominating witnesses: 1980
+Positive lower-bound identities (sufficiency): 6912
+Necessary-condition counterexample: (Fraction(1, 1), Fraction(9, 10), Fraction(1, 2)) -> (Fraction(19, 10), Fraction(17, 10), Fraction(1, 2))
+  Exact dominator: (Fraction(1, 1), Fraction(1, 1), Fraction(3, 10)) -> (Fraction(8, 5), Fraction(17, 10), Fraction(3, 10))
+Original-coordinate realizability, C: 729 / 729 exact
+Original-coordinate realizability, CD: 729 / 729 exact
+Original-coordinate realizability, CK: 729 / 729 exact
+Original-coordinate realizability, CDK: 729 / 729 exact
+Boundary x=2/3, g>0: 12 exact dominance checks
+PASS: exact rational regression checks. Not a wrapper/CSV certificate.
+exit code: 0

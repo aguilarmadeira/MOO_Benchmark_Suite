@@ -1,0 +1,29 @@
+dtlz5_c_12D          front   151 reproduced 1 (1.9e-16)  center_excluded_certified  sampling 0  x0 1  dim 1
+dtlz5_cd_12D         front   301 reproduced 1 (1.9e-16)  center_excluded_certified  sampling 0  x0 1  dim 1
+dtlz5_cdk_12D        front   301 reproduced 1 (1.9e-16)  center_excluded_certified  sampling 0  x0 1  dim 1
+dtlz5_ck_12D         front   301 reproduced 1 (1.9e-16)  center_excluded_certified  sampling 0  x0 1  dim 1
+dtlz5_d_12D          front     9 reproduced 1 (1.1e-16)  center_excluded_certified  sampling 0  x0 1  dim 1
+dtlz5_dk_12D         front     9 reproduced 1 (1.1e-16)  center_excluded_certified  sampling 0  x0 1  dim 1
+dtlz5_k_12D          front     9 reproduced 1 (1.1e-16)  center_excluded_certified  sampling 0  x0 1  dim 1
+dtlz5n2_c_2D         front  2001 reproduced 1 (2.4e-16)  center_excluded_certified  sampling 0  x0 1  dim 1
+dtlz5n2_cd_2D        front  2001 reproduced 1 (2.4e-16)  center_excluded_certified  sampling 0  x0 1  dim 1
+dtlz5n2_ck_2D        front  2001 reproduced 1 (2.4e-16)  center_excluded_certified  sampling 0  x0 1  dim 1
+dtlz5n2_d_2D         front   151 reproduced 1 (2.2e-16)  center_excluded_certified  sampling 0  x0 1  dim 1
+dtlz5n2_dk_2D        front   151 reproduced 1 (2.2e-16)  center_excluded_certified  sampling 0  x0 1  dim 1
+dtlz5n2_k_2D         front   151 reproduced 1 (2.2e-16)  center_excluded_certified  sampling 0  x0 1  dim 1
+dtlz6_c_22D          front  5184 reproduced 1 (4.8e-16)  center_excluded_certified  sampling 0  x0 1  dim 1
+dtlz6_cd_22D         front   720 reproduced 1 (3.7e-16)  center_excluded_certified  sampling 0  x0 1  dim 1
+dtlz6_cdk_22D        front   720 reproduced 1 (3.7e-16)  center_excluded_certified  sampling 0  x0 1  dim 1
+dtlz6_ck_22D         front   720 reproduced 1 (3.7e-16)  center_excluded_certified  sampling 0  x0 1  dim 1
+dtlz6_d_22D          front    25 reproduced 1 (1.7e-16)  center_excluded_certified  sampling 0  x0 1  dim 1
+dtlz6_dk_22D         front    25 reproduced 1 (1.7e-16)  center_excluded_certified  sampling 0  x0 1  dim 1
+dtlz6_k_22D          front    25 reproduced 1 (1.7e-16)  center_excluded_certified  sampling 0  x0 1  dim 1
+dtlz6n2_c_2D         front   958 reproduced 1 (3.4e-16)  center_excluded_certified  sampling 0  x0 1  dim 1
+dtlz6n2_cd_2D        front   958 reproduced 1 (3.4e-16)  center_excluded_certified  sampling 0  x0 1  dim 1
+dtlz6n2_ck_2D        front   958 reproduced 1 (3.4e-16)  center_excluded_certified  sampling 0  x0 1  dim 1
+dtlz6n2_d_2D         front    74 reproduced 1 (4.7e-16)  center_excluded_certified  sampling 0  x0 1  dim 1
+dtlz6n2_dk_2D        front    74 reproduced 1 (4.7e-16)  center_excluded_certified  sampling 0  x0 1  dim 1
+dtlz6n2_k_2D         front    74 reproduced 1 (4.7e-16)  center_excluded_certified  sampling 0  x0 1  dim 1
+
+26 instances, 0 with a failed check, 0 duplicated fingerprints
+exit code: 0

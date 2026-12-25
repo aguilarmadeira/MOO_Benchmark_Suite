@@ -1,0 +1,191 @@
+function PB = zdt2_cdk_30D()
+%ZDT2_CDK_30D  MOO Benchmark Suite v2: ZDT2, n = 30, 2 objectives, pattern CDK, baseline.
+%
+% Copyright (C) 2026 J. F. A. Madeira
+%
+% Objectives F(z) = f(T(z)): f is the original problem (embedded below), T a coordinate-wise piecewise-affine
+% bijection of the canonical interval. Continuous coordinates: values in the original box; ordered discrete:
+% grid index 1..m (uniform grid); categorical: labels k<i>_1..k<i>_m. The reference Pareto front of this
+% instance and its status are in catalogue.csv, not here.
+% Variables: x1:C x2:K x3:D x4:C x5:D x6:K x7:C x8:K x9:D x10:C x11:D x12:K x13:C x14:K x15:D x16:C x17:D x18:K x19:C x20:K x21:D x22:C x23:D x24:K x25:C x26:K x27:D x28:C x29:D x30:K
+% Usage: PB = zdt2_cdk_30D(); F = PB.func_idx(PB.x0_idx);   % column vector of 2 objectives
+%
+lb = [0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0];
+ub = [1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0];
+tk = [NaN 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0];   % knots of T: working value for continuous coordinates, canonical u for finite ones (NaN: affine)
+tv = [NaN 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0];   % their images
+m = 9;
+vt = {'C','K','D','C','D','K','C','K','D','C','D','K','C','K','D','C','D','K','C','K','D','C','D','K','C','K','D','C','D','K'};
+E = cell(1, 30);
+E{2} = [6.0 9.0 1.0 8.0 3.0 5.0 7.0 2.0 4.0];   % label j -> grid node
+E{6} = [7.0 5.0 3.0 1.0 9.0 4.0 6.0 8.0 2.0];   % label j -> grid node
+E{8} = [9.0 8.0 7.0 2.0 4.0 6.0 1.0 3.0 5.0];   % label j -> grid node
+E{12} = [5.0 2.0 7.0 8.0 9.0 4.0 6.0 1.0 3.0];   % label j -> grid node
+E{14} = [4.0 6.0 2.0 9.0 8.0 1.0 3.0 5.0 7.0];   % label j -> grid node
+E{18} = [9.0 8.0 7.0 2.0 4.0 6.0 1.0 3.0 5.0];   % label j -> grid node
+E{20} = [5.0 9.0 3.0 7.0 1.0 2.0 4.0 6.0 8.0];   % label j -> grid node
+E{24} = [3.0 9.0 7.0 8.0 5.0 1.0 2.0 4.0 6.0];   % label j -> grid node
+E{26} = [4.0 7.0 6.0 1.0 9.0 3.0 5.0 8.0 2.0];   % label j -> grid node
+E{30} = [3.0 5.0 8.0 7.0 1.0 2.0 4.0 6.0 9.0];   % label j -> grid node
+ProblemData = cell(1, 30);
+ProblemData{1} = [lb(1); ub(1)];
+ProblemData{2} = arrayfun(@(j) sprintf('k2_%d', j), (1:m)', 'UniformOutput', false);
+ProblemData{3} = {(1:m)'};
+ProblemData{4} = [lb(4); ub(4)];
+ProblemData{5} = {(1:m)'};
+ProblemData{6} = arrayfun(@(j) sprintf('k6_%d', j), (1:m)', 'UniformOutput', false);
+ProblemData{7} = [lb(7); ub(7)];
+ProblemData{8} = arrayfun(@(j) sprintf('k8_%d', j), (1:m)', 'UniformOutput', false);
+ProblemData{9} = {(1:m)'};
+ProblemData{10} = [lb(10); ub(10)];
+ProblemData{11} = {(1:m)'};
+ProblemData{12} = arrayfun(@(j) sprintf('k12_%d', j), (1:m)', 'UniformOutput', false);
+ProblemData{13} = [lb(13); ub(13)];
+ProblemData{14} = arrayfun(@(j) sprintf('k14_%d', j), (1:m)', 'UniformOutput', false);
+ProblemData{15} = {(1:m)'};
+ProblemData{16} = [lb(16); ub(16)];
+ProblemData{17} = {(1:m)'};
+ProblemData{18} = arrayfun(@(j) sprintf('k18_%d', j), (1:m)', 'UniformOutput', false);
+ProblemData{19} = [lb(19); ub(19)];
+ProblemData{20} = arrayfun(@(j) sprintf('k20_%d', j), (1:m)', 'UniformOutput', false);
+ProblemData{21} = {(1:m)'};
+ProblemData{22} = [lb(22); ub(22)];
+ProblemData{23} = {(1:m)'};
+ProblemData{24} = arrayfun(@(j) sprintf('k24_%d', j), (1:m)', 'UniformOutput', false);
+ProblemData{25} = [lb(25); ub(25)];
+ProblemData{26} = arrayfun(@(j) sprintf('k26_%d', j), (1:m)', 'UniformOutput', false);
+ProblemData{27} = {(1:m)'};
+ProblemData{28} = [lb(28); ub(28)];
+ProblemData{29} = {(1:m)'};
+ProblemData{30} = arrayfun(@(j) sprintf('k30_%d', j), (1:m)', 'UniformOutput', false);
+PB.name = 'zdt2_cdk_30D';
+PB.base_problem = 'ZDT2';
+PB.suite = 'MOO Benchmark Suite v2';
+PB.nvar = 30;
+PB.nobj = 2;
+PB.var_types = vt;
+PB.pattern = 'CDK';
+PB.strategy = 'baseline';
+PB.cardinality = [Inf 9 9 Inf 9 9 Inf 9 9 Inf 9 9 Inf 9 9 Inf 9 9 Inf 9 9 Inf 9 9 Inf 9 9 Inf 9 9];
+PB.lb = lb(:); PB.ub = ub(:);
+PB.m = m;
+PB.ProblemData = ProblemData;
+PB.x0_idx = [0.25048828125 3.0 3.0 0.7122032486463974 4.0 8.0 0.38469366985548537 7.0 6.0 0.3864857107712493 2.0 3.0 0.039262343842950624 5.0 8.0 0.36525453898184407 4.0 2.0 0.3167743372688795 1.0 1.0 0.989264540938952 4.0 5.0 0.57838239982995 9.0 9.0 0.5895711415844178 4.0 6.0];   % protocol starting point (Halton)
+D = struct('name', 'zdt2_cdk_30D', 'n', 30, 'm', m, 'lb', lb(:), 'ub', ub(:), 'tk', tk(:), 'tv', tv(:));
+D.vt = vt; D.E = E;
+PB.func_idx = @(z) objective(z, D);
+PB.decode = @(z) decode(z, D);
+PB.idx2cell = @(z) idx2cell(z, D);
+PB.cell2idx = @(xr) cell2idx(xr, D);
+PB.func_F = @(xr) objective(cell2idx(xr, D), D);
+end
+
+function f = objective(z, D)
+f = ZDT2_orig(decode(z, D));
+f = f(:);
+end
+
+function x = decode(z, D)
+if ~isnumeric(z) || numel(z) ~= D.n || ~all(isfinite(z(:)))
+    error('%s: z must be a finite numeric vector with %d entries.', D.name, D.n);
+end
+x = zeros(D.n, 1);
+for i = 1:D.n
+    a = D.lb(i); b = D.ub(i);
+    switch D.vt{i}
+        case 'C'
+            v = z(i); tl = 1e-12 * (b - a);
+            if v < a - tl || v > b + tl, error('%s: x%d = %g outside [%g, %g].', D.name, i, v, a, b); end
+            x(i) = T_map(min(max(v, a), b), a, b, D.tk(i), a, b, D.tv(i)); continue
+        case 'D'
+            k = z(i); if k ~= round(k) || k < 1 || k > D.m, error('%s: x%d must be an integer in 1..%d.', D.name, i, D.m); end
+            u = (k - 1) / (D.m - 1);
+        otherwise
+            k = z(i); if k ~= round(k) || k < 1 || k > D.m, error('%s: x%d must be a label index in 1..%d.', D.name, i, D.m); end
+            u = (D.E{i}(k) - 1) / (D.m - 1);
+    end
+    x(i) = T_map(u, 0, 1, D.tk(i), a, b, D.tv(i));
+end
+end
+
+function x = T_map(s, s0, s1, sk, a, b, xk)
+% increasing piecewise-affine bijection [s0,s1] -> [a,b] through (sk, xk); affine when sk is NaN.
+% Exact at the knot by equality only (no tolerance), so T stays strictly increasing.
+if ~isnan(sk) && s == sk, x = xk; return; end
+if s <= s0, x = a; return; end
+if s >= s1, x = b; return; end
+if isnan(sk) || sk <= s0 || sk >= s1
+    if s0 == a && s1 == b, x = s; else, x = a + (s - s0) * (b - a) / (s1 - s0); end
+elseif s < sk, x = a + (s - s0) * (xk - a) / (sk - s0);
+else, x = xk + (s - sk) * (b - xk) / (s1 - sk);
+end
+end
+
+function xr = idx2cell(z, D)
+xr = cell(1, D.n);
+for i = 1:D.n
+    if strcmp(D.vt{i}, 'K'), xr{i} = sprintf('k%d_%d', i, z(i)); else, xr{i} = z(i); end
+end
+end
+
+function z = cell2idx(xr, D)
+if ~iscell(xr) || numel(xr) ~= D.n, error('%s: x must be a cell with %d entries.', D.name, D.n); end
+z = zeros(1, D.n);
+for i = 1:D.n
+    if strcmp(D.vt{i}, 'K')
+        s = xr{i}; p = sprintf('k%d_', i);
+        if ~ischar(s) || numel(s) <= numel(p) || ~strcmp(s(1:numel(p)), p), error('%s: x%d must be a label k%d_j.', D.name, i, i); end
+        z(i) = str2double(s(numel(p)+1:end));
+    else
+        v = xr{i}; if ~isnumeric(v) || ~isscalar(v) || ~isfinite(v), error('%s: x%d must be a finite number.', D.name, i); end
+        z(i) = v;
+    end
+end
+end
+
+% ---- original problem (MOModels_Matlab, DMS collection) ----
+function f = ZDT2_orig(x)
+% ZDT2 function
+%
+%   As described by E. Zitzler, K. Deb, and L. Thiele in "Comparison of
+%   Multiobjective Evolutionary Algorithms: Empirical Results", Evolutionary 
+%   Computation 8(2): 173-195, 2000
+%
+%   Example T2.
+%
+%   This file is part of a collection of problems developed for
+%   derivative-free multiobjective optimization in
+%   A. L. Custódio, J. F. A. Madeira, A. I. F. Vaz, and L. N. Vicente,
+%   Direct Multisearch for Multiobjective Optimization, 2010.
+%
+%   Written by the authors in June 1, 2010.
+%   Adapted to MATLAB format in November 2025.
+%
+%   Input: x is a m-dimensional vector, where m = 30
+%
+%   Problem characteristics:
+%   m = 30 variables; 2 objectives.
+%   Bounds: x1 in [0,1], x2 in [0,1], x3 in [0,1], x4 in [0,1], x5 in [0,1], x6 in [0,1], x7 in [0,1], x8 in [0,1], x9 in [0,1], x10 in [0,1], x11 in [0,1], x12 in [0,1], x13 in [0,1], x14 in [0,1], x15 in [0,1], x16 in [0,1], x17 in [0,1], x18 in [0,1], x19 in [0,1], x20 in [0,1], x21 in [0,1], x22 in [0,1], x23 in [0,1], x24 in [0,1], x25 in [0,1], x26 in [0,1], x27 in [0,1], x28 in [0,1], x29 in [0,1], x30 in [0,1]
+%
+%   Output: f is a 2-dimensional vector with the function values
+
+% Number of variables
+m = 30;
+
+% Objective function 1
+f1 = x(1);
+
+% Calculate g(x)
+gx = 1 + 9/(m-1) * sum(x(2:m));
+
+% Calculate h - Note the difference from ZDT1: here (f1/gx)^2 is used
+h = 1 - (f1/gx)^2;
+
+% Objective function 2
+f2 = gx * h;
+
+% Vector of objective functions
+f = [f1; f2];
+
+
+end

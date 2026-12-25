@@ -1,0 +1,6 @@
+wfg7_c_8D: 29413 stored points; on the scaled sphere and on the grid j/171: 29413 (max |r - 1| 1.1e-16); independent realisation of 2000 targets at g = 0: max error 4.0e-15; dominated by a Halton decision vector: 0
+wfg7_cd_8D: 29413 stored points; on the scaled sphere and on the grid j/171: 29413 (max |r - 1| 1.1e-16); independent realisation of 2000 targets at g = 0: max error 2.7e-15; dominated by a Halton decision vector: 0
+wfg7_ck_8D: 29413 stored points; on the scaled sphere and on the grid j/171: 29413 (max |r - 1| 1.1e-16); independent realisation of 2000 targets at g = 0: max error 2.7e-15; dominated by a Halton decision vector: 0
+wfg7_cdk_8D: 29413 stored points; on the scaled sphere and on the grid j/171: 29413 (max |r - 1| 1.1e-16); independent realisation of 2000 targets at g = 0: max error 2.7e-15; dominated by a Halton decision vector: 0
+PASS: all 4 continuous / mixed WFG7 instances
+exit code: 0

@@ -1,0 +1,7 @@
+wfg9_d_8D: nodes and 2000 sample vectors written; sigma reduction: 200 pairs with equal sigma, max |F1 - F2 - c (1,1,1)| = 8.46e-14
+wfg9_k_8D: nodes and 2000 sample vectors written; sigma reduction: 200 pairs with equal sigma, max |F1 - F2 - c (1,1,1)| = 8.20e-14
+wfg9_dk_8D: nodes and 2000 sample vectors written; sigma reduction: 200 pairs with equal sigma, max |F1 - F2 - c (1,1,1)| = 4.00e-14
+wfg9_cd_8D: finite-coordinate nodes written
+wfg9_ck_8D: finite-coordinate nodes written
+wfg9_cdk_8D: finite-coordinate nodes written
+exit code: 0

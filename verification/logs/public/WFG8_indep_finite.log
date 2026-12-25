@@ -1,0 +1,5 @@
+wfg8_d_8D: formula vs wrapper 8.9e-16; 49 position sums; G in [0.01327, 0.7504]; front 465 vs stored 465; identical: True; near decisions in 50 digits: 0
+wfg8_dk_8D: formula vs wrapper 8.9e-16; 49 position sums; G in [0.01327, 0.7504]; front 465 vs stored 465; identical: True; near decisions in 50 digits: 0
+wfg8_k_8D: formula vs wrapper 8.9e-16; 49 position sums; G in [0.01327, 0.7504]; front 465 vs stored 465; identical: True; near decisions in 50 digits: 0
+PASS: all 3 finite WFG8 instances
+exit code: 0

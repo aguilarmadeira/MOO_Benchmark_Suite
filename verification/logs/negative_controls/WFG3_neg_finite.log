@@ -1,0 +1,10 @@
+wfg3_c_8D: 29501 stored points; satisfy the characterisation (all three components within 1e-12): 29501; on F0 601 (max residual 8.9e-16), on F+ 28900 (min x1 there 0.668627, max residual 3.1e-15); dominated by a Halton point of [0,1]^3: 0
+wfg3_cd_8D: 29501 stored points; satisfy the characterisation (all three components within 1e-12): 29501; on F0 601 (max residual 8.9e-16), on F+ 28900 (min x1 there 0.668627, max residual 3.1e-15); dominated by a Halton point of [0,1]^3: 0
+wfg3_cdk_8D: 29501 stored points; satisfy the characterisation (all three components within 1e-12): 29501; on F0 601 (max residual 8.9e-16), on F+ 28900 (min x1 there 0.668627, max residual 3.1e-15); dominated by a Halton point of [0,1]^3: 0
+wfg3_ck_8D: 29501 stored points; satisfy the characterisation (all three components within 1e-12): 29501; on F0 601 (max residual 8.9e-16), on F+ 28900 (min x1 there 0.668627, max residual 3.1e-15); dominated by a Halton point of [0,1]^3: 0
+wfg3_d_8D: 128038 distinct candidate vectors, brute-force front 2100, stored 2100, identical: True, smallest gap between distinct objective values 1.45e-05 (tolerance 1e-12)
+wfg3_dk_8D: 128038 distinct candidate vectors, brute-force front 2100, stored 2099, identical: False, smallest gap between distinct objective values 1.45e-05 (tolerance 1e-12)
+wfg3_k_8D: 128038 distinct candidate vectors, brute-force front 2100, stored 2100, identical: True, smallest gap between distinct objective values 1.45e-05 (tolerance 1e-12)
+FAIL: 1 problem(s)
+  wfg3_dk_8D: stored front differs from the brute-force front
+exit code: 1

@@ -1,0 +1,5 @@
+wfg9_d_8D: formula vs wrapper 4.8e-13; 3508 sigma_d classes (min gap 6.9e-04); reference class g* = 0.0122752; 306882 survivors + 28561 reference candidates, 107664 after the sweep; front 99211 clusters vs stored 99211 clusters (max distance 1.5e-12); identical: True; near comparisons decided in 50 digits: 18964
+wfg9_dk_8D: formula vs wrapper 1.7e-12; 3508 sigma_d classes (min gap 6.9e-04); reference class g* = 0.0122752; 306882 survivors + 28561 reference candidates, 107664 after the sweep; front 99211 clusters vs stored 99211 clusters (max distance 1.5e-12); identical: True; near comparisons decided in 50 digits: 18964
+wfg9_k_8D: formula vs wrapper 5.7e-13; 3508 sigma_d classes (min gap 6.9e-04); reference class g* = 0.0122752; 306882 survivors + 28561 reference candidates, 107664 after the sweep; front 99211 clusters vs stored 99211 clusters (max distance 1.5e-12); identical: True; near comparisons decided in 50 digits: 18964
+PASS: all 3 finite WFG9 instances
+exit code: 0

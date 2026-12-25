@@ -1,0 +1,3 @@
+WFG2_indep: exit 1
+RESULT: 1 verifiers, 1 unexpected failure(s), 0 declared failure(s)
+runner exit: 1

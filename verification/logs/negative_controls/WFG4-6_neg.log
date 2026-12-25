@@ -1,0 +1,12 @@
+wfg6_c_8D: 29413 stored points; on the scaled sphere (|r - 1| <= 1e-12) and (x1, x2) in X1 x X2: 29412 (max |r - 1| 9.5e-02); X1 = [[0.0, 1.0]]; dominated by a Halton decision vector: 0
+wfg6_cd_8D: 29413 stored points; on the scaled sphere (|r - 1| <= 1e-12) and (x1, x2) in X1 x X2: 29413 (max |r - 1| 1.1e-16); X1 = [[np.float64(0.0), np.float64(1.0)]]; dominated by a Halton decision vector: 0
+wfg6_cdk_8D: 29413 stored points; on the scaled sphere (|r - 1| <= 1e-12) and (x1, x2) in X1 x X2: 29413 (max |r - 1| 1.1e-16); X1 = [[np.float64(0.0), np.float64(1.0)]]; dominated by a Halton decision vector: 0
+wfg6_ck_8D: 29413 stored points; on the scaled sphere (|r - 1| <= 1e-12) and (x1, x2) in X1 x X2: 29413 (max |r - 1| 1.1e-16); X1 = [[np.float64(0.0), np.float64(1.0)]]; dominated by a Halton decision vector: 0
+wfg6_d_8D: 1261 distinct candidate vectors (all m^4 positions at d*), brute-force front 1261, stored 1260, identical: False
+wfg6_dk_8D: candidate file missing
+wfg6_k_8D: 1261 distinct candidate vectors (all m^4 positions at d*), brute-force front 1261, stored 1261, identical: True
+FAIL: 3 problem(s)
+  wfg6_c_8D: 1 points off the characterisation
+  wfg6_d_8D: stored front differs from the brute-force front
+  wfg6_dk_8D: candidate file missing
+exit code: 1

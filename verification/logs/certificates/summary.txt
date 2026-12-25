@@ -1,0 +1,14 @@
+01_ZDT_DTLZ: exit code: 0; 63 instances, 0 with a failed check, 0 duplicated fingerprints
+02_BK1_Fonseca_Kursawe_MOP2: exit code: 0; 26 instances, 0 with a failed check, 0 duplicated fingerprints
+03_DTLZ5_DTLZ6: exit code: 0; 26 instances, 0 with a failed check, 0 duplicated fingerprints
+04_DTLZ_variants: exit code: 0; 52 instances, 0 with a failed check, 0 duplicated fingerprints
+05_ZLT1: exit code: 0; 7 instances, 0 with a failed check, 0 duplicated fingerprints
+06_WFG1: exit code: 0; 7 instances, 0 with a failed check, 0 duplicated fingerprints
+07_WFG2: exit code: 0; 7 instances, 0 with a failed check, 0 duplicated fingerprints
+08_WFG3: exit code: 0; 7 instances, 0 with a failed check, 0 duplicated fingerprints
+09_WFG4: exit code: 0; 7 instances, 0 with a failed check, 0 duplicated fingerprints
+10_WFG5: exit code: 0; 7 instances, 0 with a failed check, 0 duplicated fingerprints
+11_WFG6: exit code: 0; 7 instances, 0 with a failed check, 0 duplicated fingerprints
+12_WFG7: exit code: 0; 7 instances, 0 with a failed check, 0 duplicated fingerprints
+13_WFG8: exit code: 0; 7 instances, 0 with a failed check, 0 duplicated fingerprints
+14_WFG9: exit code: 0; 7 instances, 0 with a failed check, 0 duplicated fingerprints

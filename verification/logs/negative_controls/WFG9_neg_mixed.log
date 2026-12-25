@@ -1,0 +1,5 @@
+wfg9_cd_8D: 28687 stored points; (a) 300 random sigma_d values, G~ in [0.001116, 0.8674], 1200000 points: stored points dominated 1; (b) dominated by reserved Halton decision vectors: 0; (c) dominated by another stored point: 1
+wfg9_ck_8D: missing input
+wfg9_cdk_8D: missing input
+FAIL: ['wfg9_cd_8D', 'wfg9_ck_8D: missing input', 'wfg9_cdk_8D: missing input']
+exit code: 1

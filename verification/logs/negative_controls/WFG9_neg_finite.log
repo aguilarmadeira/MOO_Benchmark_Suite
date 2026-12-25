@@ -1,0 +1,8 @@
+wfg9_d_8D: formula vs wrapper 4.8e-13; 3508 sigma_d classes (min gap 6.9e-04); reference class g* = 0.0122752; 306882 survivors + 28561 reference candidates, 107664 after the sweep; front 99211 clusters vs stored 99210 clusters (max distance 7.9e-04); identical: False; near comparisons decided in 50 digits: 18964
+wfg9_dk_8D: front or export missing
+wfg9_k_8D: front or export missing
+FAIL: 3 problem(s)
+  wfg9_d_8D: stored front differs
+  wfg9_dk_8D: front or export missing
+  wfg9_k_8D: front or export missing
+exit code: 1

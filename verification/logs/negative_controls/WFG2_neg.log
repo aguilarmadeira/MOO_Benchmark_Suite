@@ -1,0 +1,11 @@
+wfg2_c_8D: 30352 stored points; dominated by an independent grid point u < x1 - 1e-6: 1 (min margin -8.332e-03); outside the grid Pareto pieces: 0; points per piece [4682, 8909, 5587, 4379, 3775, 3020]; pieces [0.00000, 0.04159], [0.12969, 0.20960], [0.35494, 0.40499], [0.56405, 0.60336], [0.76910, 0.80252], [0.97244, 1.00000]
+wfg2_cd_8D: 30352 stored points; dominated by an independent grid point u < x1 - 1e-6: 0 (min margin 1.913e-11); outside the grid Pareto pieces: 0; points per piece [4682, 8909, 5587, 4379, 3775, 3020]; pieces [0.00000, 0.04159], [0.12969, 0.20960], [0.35494, 0.40499], [0.56405, 0.60336], [0.76910, 0.80252], [0.97244, 1.00000]
+wfg2_cdk_8D: 30352 stored points; dominated by an independent grid point u < x1 - 1e-6: 0 (min margin 1.913e-11); outside the grid Pareto pieces: 0; points per piece [4682, 8909, 5587, 4379, 3775, 3020]; pieces [0.00000, 0.04159], [0.12969, 0.20960], [0.35494, 0.40499], [0.56405, 0.60336], [0.76910, 0.80252], [0.97244, 1.00000]
+wfg2_ck_8D: 30352 stored points; dominated by an independent grid point u < x1 - 1e-6: 0 (min margin 1.913e-11); outside the grid Pareto pieces: 0; points per piece [4682, 8909, 5587, 4379, 3775, 3020]; pieces [0.00000, 0.04159], [0.12969, 0.20960], [0.35494, 0.40499], [0.56405, 0.60336], [0.76910, 0.80252], [0.97244, 1.00000]
+wfg2_d_8D: 601 distinct candidate vectors, brute-force front 201, stored 200, identical: False, tied component differences 6915, closest non-tie difference 4.7e-7
+wfg2_dk_8D: 601 distinct candidate vectors, brute-force front 201, stored 201, identical: True, tied component differences 6915, closest non-tie difference 4.7e-7
+wfg2_k_8D: 601 distinct candidate vectors, brute-force front 201, stored 201, identical: True, tied component differences 6915, closest non-tie difference 4.7e-7
+FAIL: 2 problem(s)
+  wfg2_c_8D: 1 dominated, 0 outside the pieces
+  wfg2_d_8D: stored front differs
+exit code: 1

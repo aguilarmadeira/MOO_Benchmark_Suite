@@ -1,0 +1,8 @@
+wfg8_d_8D: formula vs wrapper 8.9e-16; 49 position sums; G in [0.01327, 0.7504]; front 465 vs stored 464; identical: False; near decisions in 50 digits: 0
+wfg8_dk_8D: front or export missing
+wfg8_k_8D: front or export missing
+FAIL: 3 problem(s)
+  wfg8_d_8D: stored front differs
+  wfg8_dk_8D: front or export missing
+  wfg8_k_8D: front or export missing
+exit code: 1

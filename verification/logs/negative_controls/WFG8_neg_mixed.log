@@ -1,0 +1,5 @@
+wfg8_cd_8D: 46859 stored points, G in [0.0005149, 0.3194]; 322 position sums: random search improves G at 0; dominated by reserved Halton decision vectors: 0; dominated by another stored point: 1
+wfg8_ck_8D: 46858 stored points, G in [0.0005149, 0.3194]; 322 position sums: random search improves G at 0; dominated by reserved Halton decision vectors: 0; dominated by another stored point: 0
+wfg8_cdk_8D: 37451 stored points, G in [0.004664, 0.5534]; 294 position sums: random search improves G at 0; dominated by reserved Halton decision vectors: 0; dominated by another stored point: 0
+FAIL: ['wfg8_cd_8D']
+exit code: 1

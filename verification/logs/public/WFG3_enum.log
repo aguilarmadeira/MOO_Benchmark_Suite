@@ -1,0 +1,4 @@
+wfg3_d_8D: m = 13, |X1| = 25, |T| = 25, |G| = 214, 133750 candidate vectors evaluated by the wrapper
+wfg3_k_8D: m = 13, |X1| = 25, |T| = 25, |G| = 214, 133750 candidate vectors evaluated by the wrapper
+wfg3_dk_8D: m = 13, |X1| = 25, |T| = 25, |G| = 214, 133750 candidate vectors evaluated by the wrapper
+exit code: 0
