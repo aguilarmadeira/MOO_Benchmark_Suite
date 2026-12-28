@@ -1,0 +1,9 @@
+wfg4_c_8D: 29413 stored points; on the scaled sphere (|r - 1| <= 1e-12) and (x1, x2) in X1 x X2: 29413 (max |r - 1| 1.1e-16); X1 = [[0.0, 1.0]]; dominated by a Halton decision vector: 0
+wfg4_cd_8D: 29584 stored points; on the scaled sphere (|r - 1| <= 1e-12) and (x1, x2) in X1 x X2: 29584 (max |r - 1| 1.1e-16); X1 = [[np.float64(0.0172), np.float64(1.0)]]; dominated by a Halton decision vector: 0
+wfg4_cdk_8D: 29584 stored points; on the scaled sphere (|r - 1| <= 1e-12) and (x1, x2) in X1 x X2: 29584 (max |r - 1| 1.1e-16); X1 = [[np.float64(0.0164), np.float64(1.0)]]; dominated by a Halton decision vector: 0
+wfg4_ck_8D: 29584 stored points; on the scaled sphere (|r - 1| <= 1e-12) and (x1, x2) in X1 x X2: 29584 (max |r - 1| 1.1e-16); X1 = [[np.float64(0.0172), np.float64(1.0)]]; dominated by a Halton decision vector: 0
+wfg4_d_8D: 6084 distinct candidate vectors (all m^4 positions at d*), brute-force front 6084, stored 6084, identical: True
+wfg4_dk_8D: 6084 distinct candidate vectors (all m^4 positions at d*), brute-force front 6084, stored 6084, identical: True
+wfg4_k_8D: 6084 distinct candidate vectors (all m^4 positions at d*), brute-force front 6084, stored 6084, identical: True
+PASS: all 7 WFG4 instances
+exit code: 0

@@ -21,5 +21,6 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 This licence covers the code of this collection: the wrappers in core/, run_example.m and the scripts in verification/.
-The documentation and data (docs/, README.md, catalogue.csv, reference_fronts/ and verification/logs/) are licensed
+The documentation and data (docs/, README.md, catalogue.csv, KNOT_DISTANCES.csv, reference_fronts/,
+verification/logs/, verification/COVERAGE/coverage.csv and verification/COVERAGE/comparison.csv) are licensed
 under CC BY 4.0; see LICENSE-docs.

@@ -1,0 +1,8 @@
+dtlz4_c_12D: 1667 candidates, 1667 nondominated distinct vectors, max |sum f^2 - 1| = 4.44e-16
+dtlz4_cd_12D: 3417 candidates, 804 nondominated distinct vectors, max |sum f^2 - 1| = 2.22e-16
+dtlz4_ck_12D: 3417 candidates, 804 nondominated distinct vectors, max |sum f^2 - 1| = 2.22e-16
+dtlz4_cdk_12D: 2613 candidates, 804 nondominated distinct vectors, max |sum f^2 - 1| = 2.22e-16
+dtlz4n2_c_2D: 201 candidates, 201 nondominated distinct vectors, max |sum f^2 - 1| = 2.22e-16
+dtlz4n2_cd_2D: 201 candidates, 201 nondominated distinct vectors, max |sum f^2 - 1| = 2.22e-16
+dtlz4n2_ck_2D: 201 candidates, 201 nondominated distinct vectors, max |sum f^2 - 1| = 2.22e-16
+exit code: 0

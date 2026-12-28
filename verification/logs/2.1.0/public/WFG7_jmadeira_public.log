@@ -1,0 +1,6 @@
+wfg7_c_8D: 29413 points, full-vector reproduction PASS, max abs error 1.5099033134902129e-14
+wfg7_cd_8D: 29413 points, full-vector reproduction PASS, max abs error 6.2172489379008766e-15
+wfg7_ck_8D: 29413 points, full-vector reproduction PASS, max abs error 6.2172489379008766e-15
+wfg7_cdk_8D: 29413 points, full-vector reproduction PASS, max abs error 4.8849813083506888e-15
+PASS: four continuous/mixed WFG7 prototypes. Finite D/K/DK are NOT checked here.
+exit code: 0

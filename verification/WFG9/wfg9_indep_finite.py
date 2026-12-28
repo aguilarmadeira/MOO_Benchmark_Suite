@@ -4,7 +4,7 @@ Usage: python3 wfg9_indep_finite.py <module dir> <export dir>
 
 1. Formula: WFG9 written again from WFG9.mod (b_param with u_i = mean of the later variables, s_decept on the positions,
    s_multi on the distances, r_nonsep with the next element cyclically); on 2000 Halton decision vectors it must reproduce
-   the wrapper (<= 1e-11: the double evaluation of WFG9 has errors up to ~3e-12, LEIA-ME).
+   the wrapper (<= 1e-11: the double evaluation of WFG9 has errors up to ~3e-12, docs/REFERENCE_FRONTS.md).
 2. Every decision vector is covered: g depends only on the distances, x on them only through sigma_d = y5 + ... + y8
    (checked through the wrapper in the export), so for each sigma_d class only the smallest g matters; all m^4 positions
    are evaluated for every class. The class of smallest g (g*) is efficient (norm argument). A candidate

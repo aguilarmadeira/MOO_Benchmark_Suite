@@ -1,13 +1,14 @@
-Documentation and data of the MOO Benchmark Suite v2.0.2
+Documentation and data of the MOO Benchmark Suite v2.1.0
 
 Copyright (c) 2026 José Firmino Aguilar Madeira
 
 The following files are licensed under the Creative Commons Attribution 4.0 International licence (CC BY 4.0):
-- docs/ (the atlas MOO_Benchmark_Suite_v2.0.0_atlas.pdf and FRONTS_AND_WFG_AUDIT.md),
+- docs/ (the atlas and the other documents),
 - README.md,
 - catalogue.csv,
+- KNOT_DISTANCES.csv,
 - reference_fronts/,
-- verification/logs/.
+- verification/logs/, verification/COVERAGE/coverage.csv and verification/COVERAGE/comparison.csv.
 
 Licence summary: https://creativecommons.org/licenses/by/4.0/
 Legal code:      https://creativecommons.org/licenses/by/4.0/legalcode
@@ -15,4 +16,4 @@ Legal code:      https://creativecommons.org/licenses/by/4.0/legalcode
 You may share and adapt this material for any purpose, provided that you give appropriate credit, provide a link to
 the licence and indicate if changes were made. Please cite the collection as given in CITATION.cff.
 
-The code (core/, run_example.m, verification/ except verification/logs/) is licensed under the MIT licence; see LICENSE.
+The code (core/, run_example.m, verification/ except verification/logs/, coverage.csv and comparison.csv) is licensed under the MIT licence; see LICENSE.

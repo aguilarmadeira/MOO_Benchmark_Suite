@@ -1,5 +1,5 @@
 """Rigorous interval counterexample to restricting the finite WFG7 front to g=0.
-Mathematical rational-grid model with m=13 and distance knot indices0=(8,3,5,9).
+Mathematical rational-grid model with m=13 and distance knot indices0=(5,9,7,9) (release 2.1.0).
 Checks ALL 13^4 position combinations at g=0 against one positive-g point.
 Uses mpmath.iv; no private generator imports.
 Not a complete finite-front certificate.
@@ -60,16 +60,16 @@ def objective(p, sigma, g):
 
 def main():
     p = (Q(1), Q(11, 12), Q(1), Q(1))
-    sigma = Q(49, 36)
-    g = Q(1, 36)
+    sigma = Q(27, 20)
+    g = Q(1, 28)
 
     P = objective(p, sigma, g)
-    margin = Q(193, 2000)  # 0.0965
+    margin = Q(419, 5000)  # 0.0838
 
     print('Witness positions y1..4:', p)
     print(
         'Witness distances y5..8:',
-        (Q(7, 20), Q(7, 20), Q(7, 20), Q(14, 45)),
+        (Q(7, 20), Q(7, 20), Q(3, 10), Q(7, 20)),
     )
     print('sigma=', sigma, 'g=', g)
 

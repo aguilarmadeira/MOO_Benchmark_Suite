@@ -1,0 +1,14 @@
+Exponent: 10001 values; max |piecewise-literal| = 1.42e-14
+C: 29584 exact-domain realisations; max reduced error 4.44e-16; max F error 4e-15
+  2000 off-front points: explicit dominator; min g 0.038511; max delta-F-g 2.55e-15
+CD: 29584 exact-domain realisations; max reduced error 3.33e-16; max F error 4e-15
+  2000 off-front points: explicit dominator; min g 0.038511; max delta-F-g 1.89e-15
+CK: 29584 exact-domain realisations; max reduced error 3.33e-16; max F error 4e-15
+  2000 off-front points: explicit dominator; min g 0.038511; max delta-F-g 1.89e-15
+CDK: 29584 exact-domain realisations; max reduced error 3.33e-16; max F error 4e-15
+  2000 off-front points: explicit dominator; min g 0.038511; max delta-F-g 2.78e-15
+Finite intended grid: 28561 distance vectors -> 5172 sigma classes (exact rational)
+Finite intended grid: smallest retained positive g = 1/36
+Negative controls: 4 invalid inputs rejected; naive inverse fails as expected
+PASS. Mathematical tests only; no MATLAB/Octave execution; finite front NOT enumerated.
+exit code: 0

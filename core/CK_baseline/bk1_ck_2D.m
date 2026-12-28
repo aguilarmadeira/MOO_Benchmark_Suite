@@ -12,8 +12,8 @@ function PB = bk1_ck_2D()
 %
 lb = [-5.0 -5.0];
 ub = [10.0 10.0];
-tk = [-1.8789437585733881 2.5; 0.5 0.734375];   % knots of T (rows: coordinates; working value for continuous, canonical u for finite)
-tv = [3.633744855967078 4.4337448559670785; 2.833744855967078 3.633744855967078];   % their images
+tk = [-0.5712350000000006; 0.53125];   % knots of T (rows: coordinates; working value for continuous, canonical u for finite)
+tv = [2.5; 2.5];   % their images
 m = 65;
 vt = {'C','K'};
 E = cell(1, 2);
@@ -114,7 +114,7 @@ function f = BK1_orig(x)
 %   This file is part of a collection of problems developed for
 %   derivative-free multiobjective optimization in
 %   A. L. Custódio, J. F. A. Madeira, A. I. F. Vaz, and L. N. Vicente,
-%   Direct Multisearch for Multiobjective Optimization, 2010.
+%   Direct Multisearch for Multiobjective Optimization, 2011.
 %
 %   Written by the authors in June 1, 2010.
 %

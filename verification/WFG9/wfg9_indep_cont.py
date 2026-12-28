@@ -2,7 +2,7 @@
 scaled sphere and on the grid j/171; 2000 Halton targets realised independently with a construction different from the
 generator's (distances: d* right to left; positions backwards with the right narrow branch t = 0.35 + 0.001 a and
 p2 = p4 = 0), evaluated with WFG9 written again from WFG9.mod: g = 0 and S h(x) within 1e-11 (the double evaluation of
-WFG9 has errors up to ~3e-12, LEIA-ME); regression: no stored point dominated by 20 000 Halton decision vectors.
+WFG9 has errors up to ~3e-12, docs/REFERENCE_FRONTS.md); regression: no stored point dominated by 20 000 Halton decision vectors.
 Exit 1 on any failure.  Usage: python3 wfg9_indep_cont.py <module dir>"""
 import sys, os
 import numpy as np

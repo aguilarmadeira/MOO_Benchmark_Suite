@@ -1,0 +1,10 @@
+wfg6_c_8D            front 29413 reproduced 1 (1.8e-15)  center_excluded_certified  sampling 0  x0 1  dim 1
+wfg6_cd_8D           front 29413 reproduced 1 (1.8e-15)  center_excluded_certified  sampling 0  x0 1  dim 1
+wfg6_cdk_8D          front 29413 reproduced 1 (1.8e-15)  center_excluded_certified  sampling 0  x0 1  dim 1
+wfg6_ck_8D           front 29413 reproduced 1 (1.8e-15)  center_excluded_certified  sampling 0  x0 1  dim 1
+wfg6_d_8D            front  1261 reproduced 1 (1.2e-15)  center_excluded_certified  sampling 0  x0 1  dim 1
+wfg6_dk_8D           front  1261 reproduced 1 (1.2e-15)  center_excluded_certified  sampling 0  x0 1  dim 1
+wfg6_k_8D            front  1261 reproduced 1 (1.2e-15)  center_excluded_certified  sampling 0  x0 1  dim 1
+
+7 instances, 0 with a failed check, 0 duplicated fingerprints
+exit code: 0

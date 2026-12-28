@@ -12,7 +12,7 @@ function PB = wfg9_c_8D()
 %
 lb = [0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0];
 ub = [2.0 4.0 6.0 8.0 10.0 12.0 14.0 16.0];
-tk = [NaN NaN NaN NaN 3.7481329065691202 8.897759487882944 3.691830513641213 10.085901539399483];   % knots of T: working value for continuous coordinates, canonical u for finite ones (NaN: affine)
+tk = [NaN NaN NaN NaN 7.67628 3.51432 9.071159999999999 9.000464];   % knots of T: working value for continuous coordinates, canonical u for finite ones (NaN: affine)
 tv = [NaN NaN NaN NaN 3.5 4.199999999999999 4.8999999999999995 5.6];   % their images
 m = 0;
 vt = {'C','C','C','C','C','C','C','C'};
@@ -124,7 +124,7 @@ function f = WFG9_orig(z)
 %   This file is part of a collection of problems developed for
 %   derivative-free multiobjective optimization in
 %   A. L. Custódio, J. F. A. Madeira, A. I. F. Vaz, and L. N. Vicente,
-%   Direct Multisearch for Multiobjective Optimization, 2010.
+%   Direct Multisearch for Multiobjective Optimization, 2011.
 %
 %   Written by the authors in June 1, 2010.
 %   Adapted to MATLAB format in November 2025.

@@ -12,7 +12,7 @@ function PB = dtlz3_4_cd_12D()
 %
 lb = [0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0];
 ub = [1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0];
-tk = [NaN NaN NaN 0.25 0.6196235329980186 0.8125 0.3085124218869075 0.6875 0.8418457552202407 0.1875 0.33320377991159883 0.6875];   % knots of T: working value for continuous coordinates, canonical u for finite ones (NaN: affine)
+tk = [NaN NaN NaN 0.4375 0.72331 0.4375 0.673701 0.6875 0.445122 0.25 0.611161 0.75];   % knots of T: working value for continuous coordinates, canonical u for finite ones (NaN: affine)
 tv = [NaN NaN NaN 0.5 0.5 0.5 0.5 0.5 0.5 0.5 0.5 0.5];   % their images
 m = 17;
 vt = {'C','D','C','D','C','D','C','D','C','D','C','D'};
@@ -115,7 +115,7 @@ for i = 1:D.n
 end
 end
 
-% ---- original problem (MOModels_Matlab, DMS collection) ----
+% ---- original problem (MOModels_Matlab) ----
 function f = DTLZ3_4_orig(x)
 %###############################################################################
 %
@@ -125,12 +125,10 @@ function f = DTLZ3_4_orig(x)
 %
 %   Example DTLZ3 with M = 4 objectives.
 %
-%   This file is part of a collection of problems developed for
-%   derivative-free multiobjective optimization in
-%   A. L. Custódio, J. F. A. Madeira, A. I. F. Vaz, and L. N. Vicente,
-%   Direct Multisearch for Multiobjective Optimization, 2010.
+%   This file is part of the collection of problems prepared for the
+%   development of Discrete Direct Multisearch.
 %
-%   Written by the authors in June 1, 2010.
+%   AMPL model written by J. F. A. Madeira, February 24, 2021.
 %
 %   MATLAB version by J. F. A. Madeira
 %   November 7, 2025

@@ -3,7 +3,7 @@ Usage: python3 wfg3_indep.py <module dir> [candidate dir]
 
 Finite instances (D, K, DK): the candidate CSV written by wfg3_finite_enum.m (Octave, public wrapper only) holds the image
 of EVERY admissible decision vector: f depends on z only through x1(z1,z2), t(z3,z4), g(z5..z8), and every combination of
-the three admissible value sets was evaluated by the wrapper. Brute-force 3-objective nondominance among all distinct
+the three admissible value sets was evaluated by the wrapper. The 3-objective nondominated set of all distinct
 candidates (double precision, tolerance 1e-12; the smallest gap between distinct objective values is reported and must be
 far above it) must equal
 the stored front: this checks efficiency AND completeness.
@@ -30,17 +30,22 @@ def distinct(F):
     return F[keep]
 
 
-def nondominated(F, chunk=200):
-    """brute force over all pairs; returns the nondominated set and, per objective, the smallest gap between distinct
-    values (> TOL): if it is far above TOL, every comparison at tolerance TOL is decided as it would be exactly"""
-    nd = np.ones(len(F), bool)
-    for s in range(0, len(F), chunk):
-        A = F[s:s + chunk]
-        le = np.ones((len(A), len(F)), bool); lt = np.zeros((len(A), len(F)), bool)
+def nondominated(F, chunk=500):
+    """returns the nondominated set and, per objective, the smallest gap between distinct values (> TOL): if it is far
+    above TOL, every comparison at tolerance TOL is decided as it would be exactly, and dominance is transitive.
+    The vectors are taken by increasing sum of the objectives, so a vector can only be dominated by an earlier one, and
+    it is enough to compare it with the nondominated vectors found so far and with its own block (2.1.0; up to 2.0.2 all
+    pairs were compared, with the same result)"""
+    def dominated(A, Q):
+        le = np.ones((len(A), len(Q)), bool); lt = np.zeros((len(A), len(Q)), bool)
         for j in range(3):
-            d = F[None, :, j] - A[:, None, j]                 # candidate q minus point p
+            d = Q[None, :, j] - A[:, None, j]                 # vector q minus point p
             le &= d <= TOL; lt |= d < -TOL
-        nd[s:s + chunk] = ~(le & lt).any(1)
+        return (le & lt).any(1)
+    o = np.argsort(F.sum(1), kind='stable'); nd = np.zeros(len(F), bool)
+    for s in range(0, len(F), chunk):
+        i = o[s:s + chunk]; i = i[~dominated(F[i], F[nd])]
+        nd[i[~dominated(F[i], F[i])]] = True
     gaps = []
     for j in range(3):
         u = np.unique(F[:, j]); dd = np.diff(u); dd = dd[dd > TOL]
@@ -81,10 +86,10 @@ for inst in EXPECTED:
         from scipy.spatial import cKDTree          # set equality up to 1e-12 (row order can differ at rounding level)
         d1 = cKDTree(B).query(N, p=np.inf)[0].max(); d2 = cKDTree(N).query(B, p=np.inf)[0].max()
         same = len(N) == len(B) and max(d1, d2) <= 1e-12
-        print(f'{inst}: {len(C)} distinct candidate vectors, brute-force front {len(N)}, stored {len(S)}, identical: {same}, '
+        print(f'{inst}: {len(C)} distinct candidate vectors, enumerated front {len(N)}, stored {len(S)}, identical: {same}, '
               f'smallest gap between distinct objective values {closest:.2e} (tolerance {TOL:g})')
         if not same:
-            failures.append(f'{inst}: stored front differs from the brute-force front')
+            failures.append(f'{inst}: stored front differs from the enumerated front')
         if not closest > 1e3 * TOL:
             failures.append(f'{inst}: distinct objective values closer than 1e3 x tolerance')
     else:

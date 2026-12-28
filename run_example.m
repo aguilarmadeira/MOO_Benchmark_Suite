@@ -7,12 +7,12 @@ function run_example(inst)
 %   start      PB.x0_idx (the protocol starting point stored in every wrapper)
 %   budget     100*(n + 1) objective evaluations
 %   solver     uniform random search on the admissible set (illustration only)
-%   reference  the indicator reference of the catalogue (column indicator_reference, DTLZ4 and DTLZ4n2 since
-%              2.0.1) when there is one, otherwise the reference front
-%   normalise  f_hat = (f - z_ideal) ./ (z_nadir - z_ideal), ideal and nadir of that reference
+%   reference  the indicator reference of the catalogue (column indicator_reference) when there is one, otherwise the reference front
+%   normalise  f_hat = (f - z_ideal) ./ (z_nadir - z_ideal), ideal and nadir of the true front (columns front_ideal
+%              and front_nadir); in the section complementary_numerical, minimum and maximum of the reference
 %   indicators IGD+ to that reference (main section only) and exact hypervolume of the normalised nondominated
 %              points with reference point 1.1*ones(1, nobj), any number of objectives; points beyond it do not
-%              contribute
+%              contribute; main section only: its ratio to the hypervolume of the true front (column front_hypervolume)
 % The 10 references of the section complementary_numerical are provisional: do not use them as true fronts
 % (IGD, IGD+, hypervolume gap); the hypervolume of a solver's own points with a fixed reference point is fine.
 if nargin < 1, inst = 'dtlz2_cd_12D'; end
@@ -41,14 +41,18 @@ A = F(nondominated(F), :);
 ref = row.reference_front;
 if isfield(row, 'indicator_reference') && ~isempty(row.indicator_reference), ref = row.indicator_reference; end
 R = csvread(fullfile(here, ref));
-zi = min(R, [], 1); zn = max(R, [], 1); sc = max(zn - zi, eps);
+zi = min(R, [], 1); zn = max(R, [], 1);
+if ~isempty(row.front_ideal), zi = sscanf(row.front_ideal, '%f')'; zn = sscanf(row.front_nadir, '%f')'; end
+sc = max(zn - zi, eps);
 An = (A - zi) ./ sc; Rn = (R - zi) ./ sc;
 fprintf('%s: n = %d, %d objectives, types %s; %s, %s (%s)\n', inst, n, PB.nobj, row.types, row.collection_section, ...
         row.certification_class, row.certificate_type);
 if ~isempty(row.reference_warning), fprintf('  warning: %s\n', row.reference_warning); end
 fprintf('  budget %d evaluations, %d nondominated points\n', budget, size(A, 1));
-fprintf('  hypervolume (normalised, reference point 1.1): %.6f\n', hv(An, 1.1 * ones(1, PB.nobj)));
+H = hv(An, 1.1 * ones(1, PB.nobj));
+fprintf('  hypervolume (normalised, reference point 1.1): %.6f\n', H);
 if strcmp(row.collection_section, 'main')
+    fprintf('  ratio to the hypervolume of the true front (%s): %.6f\n', row.front_hypervolume, H/str2double(row.front_hypervolume));
     fprintf('  IGD+ to %s (%d points): %.6f\n', ref, size(R, 1), igdplus(An, Rn));
 else
     fprintf('  IGD+ not reported: the reference of this instance is provisional\n');

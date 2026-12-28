@@ -5,12 +5,13 @@ This note gives the argument behind each reference front of the main collection,
 ## 1. Conventions
 
 - All objectives are minimised. P dominates Q when F(P) ≤ F(Q) in every objective and F(P) < F(Q) in at least one.
+- The numbers of vectors are those of release 2.1.0.
 - An instance is F(T(z)), where T is a bijection of the box that acts coordinate by coordinate. The front is an object of the objective space, so it depends only on the admissible values of x = T(z). In pattern C every value of the box is admissible, so the front is that of the original problem. In D, K and DK each coordinate takes a finite set of values. In CD, CK and CDK both kinds occur.
 - D, K and DK have the same admissible values and the same front. The same holds for CD and CK.
 - In every problem with separate position and distance variables, except WFG8 and WFG9, the optimum x* of the distance variables is admissible in all instances.
 - For the WFG problems, y_i = z_i/(2i), S = (2, 4, 6), four position variables z₁..z₄ and four distance variables z₅..z₈.
 
-**Types of certificate.** *Exact* fronts (`front_file = exact`) contain every efficient vector of a finite domain. *Samples* (`front_file = sample`) contain points of a front described by one of the propositions below. Equal vectors are merged. Unless stated otherwise, values are computed with 60 digits and rounded to double precision.
+**Types of certificate.** *Complete* fronts (`front_file = complete`) contain every efficient vector of a finite domain. *Samples* (`front_file = sample`) contain points of a front described by one of the propositions below. Equal vectors are merged. Unless stated otherwise, values are computed with 60 digits and rounded to double precision.
 
 ## 2. ZDT
 
@@ -43,7 +44,7 @@ On [0, 1] the efficient set is [0, 0.2514] ∪ (0.6316, 0.8594] in each position
 f_j = ψ(s_j), s_j = |x − c_j|², with ψ strictly increasing. Dominance is decided on (s₁, s₂), and the exponential never enters.
 
 - **C:** the Pareto set is the segment [c₁, c₂].
-- **Finite domains:** all points are enumerated in exact rational arithmetic. The three fronts have 368, 245 and 69 vectors.
+- **Finite domains:** all points are enumerated in exact rational arithmetic. The three fronts have 276, 189 and 32 vectors.
 - **Mixed patterns:** for fixed values of the finite coordinates, the efficient continuous part is the segment between the continuous coordinates of c₁ and c₂. Each choice gives a curve s₁ = A + t²L, s₂ = B + (1 − t)²L. Every stored point is certified nondominated by all points of all curves, in exact arithmetic.
 
 The continuous fronts of Fonseca and MOP2 are concave except near their two ends.
@@ -60,7 +61,7 @@ f_j = |x − e_j|², j = 1, 2, 3.
 
 ## 6. Kursawe
 
-- **Finite domains:** exhaustive enumeration with 60 digits; 12 vectors.
+- **Finite domains:** exhaustive enumeration with 60 digits; 27 vectors.
 - **C, CD, CK, CDK:** there is no characterisation of the front here. The references are numerical and belong to the complementary collection.
 
 ## 7. WFG1
@@ -102,7 +103,7 @@ The five local minima of h₃ and the ends of the pieces are certified in interv
 
 Let x = x₁, t = (y₃ + y₄)/2 and s = 2t − 1. Then f₁ = x + g(1 + xs), f₂ = 2x + g(1 − 2xs), f₃ = 6 − 6x + g.
 
-**Theorem** (equivalent to Ishibuchi, Masuda and Nojima, IEEE Trans. Evol. Comput. 20(5):807–813, 2016, eq. (25)). When (x, t, g) covers [0, 1]³, a point is efficient if and only if g = 0, or t = 1, x > 2/3 and g > 0.
+**Theorem** (equivalent to Ishibuchi, Masuda and Nojima, IEEE Trans. Evol. Comput. 20(5):807–813, 2016). When (x, t, g) covers [0, 1]³, a point is efficient if and only if g = 0, or t = 1, x > 2/3 and g > 0.
 
 *Proof.* The identity 3f₁ + (3/2)f₂ + f₃ = 6 + (11/2)g has positive weights, so a dominating point always has a smaller g. Hence all points with g = 0 are efficient. Now let g > 0 at P = (x, t, g).
 
@@ -110,7 +111,7 @@ Let x = x₁, t = (y₃ + y₄)/2 and s = 2t − 1. Then f₁ = x + g(1 + xs), f
 2. *t = 1, x ≤ 2/3.* The point with g = 0 and first coordinate max(0, x − g/6) dominates P.
 3. *t = 1, x > 2/3.* Suppose that Q = (x′, t′, g′) dominates P, and let δ = g − g′ > 0. From f₃, x′ ≥ x − δ/6. Then f₂(Q) ≥ 2x′(1 − g′) + g′ ≥ f₂(P) + δ(6x + g′ − 4)/3 > f₂(P), a contradiction. ∎
 
-In C, CD, CK and CDK every (x, t, g) in [0, 1]³ is realisable, so the four instances have the same front. In D, K and DK the 133750 admissible triples are filtered in exact arithmetic: 2100 vectors. `verification/WFG3/WFG3_characterization.md` gives more detail.
+In C, CD, CK and CDK every (x, t, g) in [0, 1]³ is realisable, so the four instances have the same front. In D, K and DK the 698125 admissible triples are filtered in exact arithmetic: 10407 vectors. `verification/WFG3/WFG3_characterization.md` gives more detail.
 
 ## 10. WFG4, WFG5, WFG6
 
@@ -130,18 +131,18 @@ The exponent of each position depends on the variables that follow it, distances
 
 *Proof.* With the distances at their optimum, every (x₁, x₂) in [0, 1]² is realisable: the positions are set from z₄ back to z₁, and each pair of positions has a continuous variable. So a point with g > 0 is dominated by the point with the same x and g = 0. In g = 0 the argument of the sphere applies. ∎
 
-**D, K, DK.** This argument fails, because the transformed values of the finite positions change with the distances. The front has 28361 vectors, 304 of them with g > 0.
+**D, K, DK.** This argument fails, because the transformed values of the finite positions change with the distances. The front has 28231 vectors, 174 of them with g > 0.
 
-- The distances enter x only through σ = y₅ + y₆ + y₇ + y₈. For fixed positions and σ, the combination with the smallest g dominates the others. This leaves 16493 classes.
+- The distances enter x only through σ = y₅ + y₆ + y₇ + y₈. For fixed positions and σ, the combination with the smallest g dominates the others. This leaves 5172 classes.
 - All positions with g = 0 are efficient. A candidate is discarded when a point of that set dominates it with a margin above 1e-9.
-- The 29609 surviving candidates with g > 0 are compared by brute force. Comparisons closer than 1e-9 are decided with 60 digits.
+- The 16458 surviving candidates with g > 0 are compared by brute force. Comparisons closer than 1e-9 are decided with 60 digits.
 
 ## 12. WFG8
 
 The distances depend on the variables that precede them. The positions do not depend on the distances, and g depends on the positions only through σ = y₁ + y₂ + y₃ + y₄ = 2(x₁ + x₂). So the front is the nondominated part of {S·h(x) + G(σ)(1, 1, 1)}, where G(σ) is the smallest g for that sum.
 
 - **C:** y_i = 0.35^{1/e(u_i)}, set from y₅ to y₈, gives g = 0 for any positions. So G = 0, and the front is the whole octant.
-- **D, K, DK:** σ takes 49 values and G is found by enumeration. G is never zero. The front has 465 vectors, all with g > 0.
+- **D, K, DK:** σ takes 49 values and G is found by enumeration. G is never zero. The front has 485 vectors, all with g > 0.
 - **CD, CK, CDK:** G was computed numerically, without a certificate. These references are in the complementary collection.
 
 ## 13. WFG9
@@ -149,7 +150,7 @@ The distances depend on the variables that precede them. The positions do not de
 g depends only on the distances, and g = 0 at a single vector, y₅..y₈ ≈ (0.1250, 0.1660, 0.2260, 0.35).
 
 - **C:** with the distances at that vector, every (x₁, x₂) in [0, 1]² is realisable by setting the positions from z₄ back to z₁. As in WFG7, the front is the whole octant.
-- **D, K, DK:** that vector is not on the grid, so no point has g = 0. The reduction to classes of σ = y₅ + ... + y₈ is that of WFG7, with 3508 classes. The class with the smallest g (0.012275) takes the place of g = 0. The front has 99211 vectors.
+- **D, K, DK:** that vector is not on the grid, so no point has g = 0. The reduction to classes of σ = y₅ + ... + y₈ is that of WFG7, with 7860 classes. The class with the smallest g (0.006654) takes the place of g = 0. The front has 91868 vectors.
 - **CD, CK, CDK:** numerical references, in the complementary collection.
 
 The double-precision evaluation of the wrappers has errors up to 3e-12 near the optimum. They come from the conditioning of the formulation.

@@ -1,8 +1,9 @@
 #!/usr/bin/env bash
 # Independent verification of the reference fronts of WFG2-WFG9 (folders 07-14), and a cross-check of the C references of
-# all 35 problems (CROSS), and a rebuild and check of the indicator references of DTLZ4 and DTLZ4n2 (INDICATOR, 2.0.1). Only the public wrappers (core/), the
+# all 35 problems (CROSS), and a rebuild and check of the indicator references of DTLZ4 and DTLZ4n2 (INDICATOR, 2.0.1), and a check of the coverage of
+# the sampled references, of the other indicator references and of front_hypervolume (COVERAGE, 2.1.0). Only the public wrappers (core/), the
 # stored fronts (reference_fronts/) and the catalogue are read. Requires Octave (octave-cli) and Python 3 with numpy,
-# scipy and mpmath. Each verifier writes <log dir>/<name>.log ending with its exit code; summary.txt lists them all.
+# scipy and mpmath (COVERAGE also needs moocore). Each verifier writes <log dir>/<name>.log ending with its exit code; summary.txt lists them all.
 # Usage: bash verification/run_verification.sh [log dir] [families, e.g. "WFG2 WFG9"; default all]
 # Without a log dir the logs go to a new temporary folder, printed at the start and at the end; the logs of the
 # release validation in verification/logs/ are never overwritten by default (2.0.1). summary.txt is appended to,
@@ -12,7 +13,7 @@
 set -u
 EXPECTED_FAIL=""   # names of verifiers whose failure is a declared limitation (none in release 2.0.0)
 HERE=$(cd "$(dirname "$0")" && pwd); ROOT=$(cd "$HERE/.." && pwd)
-LOG=${1:-$(mktemp -d "${TMPDIR:-/tmp}/moo_verification_XXXXXX")}; FAMS=${2:-"WFG2 WFG3 WFG4 WFG5 WFG6 WFG7 WFG8 WFG9 CROSS INDICATOR"}
+LOG=${1:-$(mktemp -d "${TMPDIR:-/tmp}/moo_verification_XXXXXX")}; FAMS=${2:-"WFG2 WFG3 WFG4 WFG5 WFG6 WFG7 WFG8 WFG9 CROSS INDICATOR COVERAGE"}
 echo "logs: $LOG"
 mkdir -p "$LOG"; W=$(mktemp -d)
 declare -A MODULE=([WFG2]=07_WFG2 [WFG3]=08_WFG3 [WFG4]=09_WFG4 [WFG5]=10_WFG5 [WFG6]=11_WFG6 [WFG7]=12_WFG7 [WFG8]=13_WFG8 [WFG9]=14_WFG9)
@@ -51,6 +52,7 @@ for F in $FAMS; do
     run INDICATOR_build oct "addpath('$HERE/INDICATOR'); for i = {'dtlz4_c_12D','dtlz4_cd_12D','dtlz4_ck_12D','dtlz4_cdk_12D','dtlz4n2_c_2D','dtlz4n2_cd_2D','dtlz4n2_ck_2D'}, build_indicator('$ROOT', i{1}, ['$X/' i{1} '_indicator.csv']); end"
     run INDICATOR_check python3 "$HERE/INDICATOR/check_indicator.py" "$ROOT" "$X"; continue
   fi
+  if [ "$F" = COVERAGE ]; then run COVERAGE_check python3 "$HERE/COVERAGE/coverage.py" check "$ROOT"; continue; fi
   V=$(view "${MODULE[$F]}"); X=$W/x_$F; mkdir -p "$X"
   case $F in
     WFG2)

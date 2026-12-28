@@ -12,8 +12,8 @@ function PB = mop2_cdk_4D()
 %
 lb = [-4.0 -4.0 -4.0 -4.0];
 ub = [4.0 4.0 4.0 4.0];
-tk = [-2.694833104709648 0.0; 0.5 0.6933333333333334; 0.32666666666666666 0.5; 0.0 1.1273891175125739];   % knots of T (rows: coordinates; working value for continuous, canonical u for finite)
-tv = [-0.2934156378600823 0.10658436213991773; -0.6934156378600823 -0.2934156378600823; -0.2934156378600823 0.10658436213991773; -0.6934156378600823 -0.2934156378600823];   % their images
+tk = [-0.5910639999999998; 0.52; 0.6466666666666666; 1.7415760000000002];   % knots of T (rows: coordinates; working value for continuous, canonical u for finite)
+tv = [0.0; 0.0; 0.0; 0.0];   % their images
 m = 151;
 vt = {'C','K','D','C'};
 E = cell(1, 4);
@@ -116,7 +116,7 @@ function f = MOP2_orig(x)
 %   This file is part of a collection of problems developed for
 %   derivative-free multiobjective optimization in
 %   A. L. Custódio, J. F. A. Madeira, A. I. F. Vaz, and L. N. Vicente,
-%   Direct Multisearch for Multiobjective Optimization, 2010.
+%   Direct Multisearch for Multiobjective Optimization, 2011.
 %
 %   Written by the authors in June 1, 2010.
 %   Adapted to MATLAB format in November 2025.

@@ -1,0 +1,4 @@
+wfg7_d_8D: nodes and 2000 sample vectors written; sigma reduction: 200 pairs with equal sigma, max |F1 - F2 - c (1,1,1)| = 1.04e-14
+wfg7_k_8D: nodes and 2000 sample vectors written; sigma reduction: 200 pairs with equal sigma, max |F1 - F2 - c (1,1,1)| = 4.00e-15
+wfg7_dk_8D: nodes and 2000 sample vectors written; sigma reduction: 200 pairs with equal sigma, max |F1 - F2 - c (1,1,1)| = 1.18e-14
+exit code: 0

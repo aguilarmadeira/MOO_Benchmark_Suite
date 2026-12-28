@@ -1,0 +1,5 @@
+wfg9_cd_8D: 28749 stored points; (a) 300 random sigma_d values, G~ in [0.004006, 0.8674], 1200000 points: stored points dominated 0; (b) dominated by reserved Halton decision vectors: 0; (c) dominated by another stored point: 0
+wfg9_ck_8D: 28749 stored points; (a) 300 random sigma_d values, G~ in [0.003884, 0.8674], 1200000 points: stored points dominated 0; (b) dominated by reserved Halton decision vectors: 0; (c) dominated by another stored point: 0
+wfg9_cdk_8D: 27670 stored points; (a) 300 random sigma_d values, G~ in [0.009227, 0.8975], 1200000 points: stored points dominated 0; (b) dominated by reserved Halton decision vectors: 0; (c) dominated by another stored point: 0
+PASS (regression only): 3 numerical WFG9 references
+exit code: 0

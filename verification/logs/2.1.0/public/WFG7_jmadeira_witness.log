@@ -1,0 +1,12 @@
+Witness positions y1..4: (Fraction(1, 1), Fraction(11, 12), Fraction(1, 1), Fraction(1, 1))
+Witness distances y5..8: (Fraction(7, 20), Fraction(7, 20), Fraction(3, 10), Fraction(7, 20))
+sigma= 27/20 g= 1/28
+F[1]= [1.91610211689639503498802287748307835508530139, 1.91610211689639503498802287748307835508543914]
+F[2]= [0.0357142857142857142857142857142857142856280874, 0.0357142857142857142857142857142857142857163356]
+F[3]= [2.07955244933688238492742620762045992407939829, 2.07955244933688238492742620762045992408017889]
+All 28561 zero-distance candidates: some objective exceeds the witness by > 419/5000
+First certifying component counts: [1, 27524, 1036]
+PASS (outward-rounded interval comparisons).
+Consequence: no g=0 point dominates P; at least one efficient point has g>0 in this finite domain.
+This does NOT prove that P itself is efficient, nor enumerate the finite front.
+exit code: 0

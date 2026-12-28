@@ -1,5 +1,24 @@
 # Changelog
 
+## 2.1.0 (2026-12-28)
+
+The optimum moves inside the box in 183 instances (27 base problems). **Results computed with 2.0.x on them are not comparable.** The other 54 wrappers, those with the optimum on the bound of the box, differ from those of 2.0.2 only in a comment, the year of a citation. The original problems, the boxes, the levels, the labels and the starting points do not change.
+
+- **Position of the optimum.** In 2.0.x the positions of ZLT1 were multiples of 1/8 of the interval, so a solver that samples dyadic grids could hit the optimum exactly. The positions of the 27 problems now follow one deterministic rule that uses no information about any solver. None is on the grids of 1/64, 1/128, 1/256, 1/1024, 1/100, 1/81 or 1/243, nor at the centre. In discrete and categorical variables the optimum is at the admissible level nearest to the position, never the middle one.
+- **BK1, Fonseca, Kursawe, MOP2:** T has one inner knot per variable instead of two. In 2.0.x the second one was at the centre of the box.
+- **Reference fronts.** 196 are those of 2.0.2 and 41 were computed again, because there the finite variables reach other values of the original problem (table in `docs/POSITION_OF_THE_OPTIMUM.md`).
+- **`KNOT_DISTANCES.csv`** (new): position of the optimum in each continuous variable and its distances to the centre, the limits, simple fractions and the usual grids.
+- **Atlas:** new, `docs/MOO_Benchmark_Suite_v2.1.0_atlas.pdf`, made from the functions, fronts and catalogue of this release. It replaces that of 2.0.0, whose errata in the README is no longer needed. Each problem has a summary, the position of the optimum and, where it applies, a caution.
+- **Documentation:** the README is now short. New files: `docs/REPORTING.md` (how to present results in an article), `docs/PROBLEMS.md` (table of the 35 problems, cautions and sources), `docs/REFERENCE_FRONTS.md` and `docs/POSITION_OF_THE_OPTIMUM.md`. They keep the information that was in the README of 2.0.2.
+- **Comments.** In DTLZ1_4 and DTLZ1_5 the recommended number of variables is that of DTLZ1, k = 5 (n = 8 and n = 9); before, the comment had k = 10, the value of DTLZ2 to DTLZ4. The headers of DTLZ1_4, DTLZ1_5, DTLZ3_4 and DTLZ3_5 now give their origin, AMPL models of 2021 prepared for Discrete Direct Multisearch. The direct multisearch paper is cited with its year of publication, 2011. The code does not change.
+- **Indicator references.** The coverage of the 122 sampled references was measured (`docs/REFERENCE_FRONTS.md`, `verification/COVERAGE`). 17 instances of DTLZ1_4, DTLZ1_5, DTLZ3_4, DTLZ3_5 and WFG1 received an indicator reference, because it is better than the stored sample in IGD, IGD+, 95th percentile, largest hole and hypervolume in two independent validations. Those of DTLZ4 and DTLZ4n2 are unchanged. No reference front changed because of this.
+- **`catalogue.csv`:** new columns `front_ideal` and `front_nadir` (extremes of the true front, for the normalisation; in 18 sampled instances the stored reference does not attain them), `front_hypervolume` (hypervolume of the true front, for hypervolume ratios) and `front_hypervolume_source`. The value `exact` of `front_file` is now `complete`, and `front_certified_exact` is now `front_certified_complete`: some of these fronts were established with 60-digit arithmetic, not with exact arithmetic. The fronts are the same.
+- **`verification/WFG7/jmadeira`:** the two scripts that describe the finite grid use the levels of 2.1.0.
+- **`verification/WFG3/wfg3_indep.py`:** the finite instances have 698125 candidate vectors (133750 in 2.0.x). The nondominated set is now found in order of the sum of the objectives instead of comparing all pairs. The result is the same.
+- `docs/FRONTS_AND_WFG_AUDIT.md`: numbers of the fronts that changed.
+- `verification/logs/2.1.0/`: complete validation of this release.
+- `CITATION.cff`, `LICENSE-docs` and `SHA256SUMS` updated.
+
 ## 2.0.2 (2026-12-25)
 
 One function changes, WFG1 (7 instances). The other 230 wrappers are identical to those of 2.0.1. The reference fronts and their certification are unchanged.

@@ -12,8 +12,8 @@ function PB = fonseca_ck_2D()
 %
 lb = [-4.0 -4.0];
 ub = [4.0 4.0];
-tk = [-1.5700045724737084 0.0; 0.390625 0.5];   % knots of T (rows: coordinates; working value for continuous, canonical u for finite)
-tv = [0.21316872427983546 0.7131687242798355; -0.21316872427983546 0.28683127572016454];   % their images
+tk = [0.20267999999999997; 0.234375];   % knots of T (rows: coordinates; working value for continuous, canonical u for finite)
+tv = [0.0; 0.0];   % their images
 m = 65;
 vt = {'C','K'};
 E = cell(1, 2);
@@ -114,7 +114,7 @@ function f = Fonseca_orig(x)
 %   This file is part of a collection of problems developed for
 %   derivative-free multiobjective optimization in
 %   A. L. Custódio, J. F. A. Madeira, A. I. F. Vaz, and L. N. Vicente,
-%   Direct Multisearch for Multiobjective Optimization, 2010.
+%   Direct Multisearch for Multiobjective Optimization, 2011.
 %
 %   Written by the authors in June 1, 2010.
 %

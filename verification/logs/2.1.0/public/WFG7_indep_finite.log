@@ -1,0 +1,5 @@
+wfg7_d_8D: formula vs wrapper 3.1e-15; 5172 sigma classes (min gap between distinct sigma 1.6e-04); 16458 survivors + 28561 G0 candidates; front 28227 clusters vs stored 28227 clusters; identical: True; comparisons with a component within 1e-9 decided in 50 digits: 30743
+wfg7_dk_8D: formula vs wrapper 3.6e-15; 5172 sigma classes (min gap between distinct sigma 1.6e-04); 16458 survivors + 28561 G0 candidates; front 28227 clusters vs stored 28227 clusters; identical: True; comparisons with a component within 1e-9 decided in 50 digits: 30743
+wfg7_k_8D: formula vs wrapper 4.9e-15; 5172 sigma classes (min gap between distinct sigma 1.6e-04); 16458 survivors + 28561 G0 candidates; front 28227 clusters vs stored 28227 clusters; identical: True; comparisons with a component within 1e-9 decided in 50 digits: 30743
+PASS: all 3 finite WFG7 instances
+exit code: 0

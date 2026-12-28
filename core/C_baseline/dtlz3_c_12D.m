@@ -12,7 +12,7 @@ function PB = dtlz3_c_12D()
 %
 lb = [0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0];
 ub = [1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0];
-tk = [NaN NaN 0.7354595336076817 0.257681755829904 0.6243484224965705 0.7910150891632373 0.3132373113854595 0.6799039780521261 0.8465706447187928 0.15480109739368997 0.32146776406035665 0.6881344307270232];   % knots of T: working value for continuous coordinates, canonical u for finite ones (NaN: affine)
+tk = [NaN NaN 0.711746 0.621371 0.538665 0.709787 0.589687 0.509863 0.56129 0.628142 0.275924 0.68468];   % knots of T: working value for continuous coordinates, canonical u for finite ones (NaN: affine)
 tv = [NaN NaN 0.5 0.5 0.5 0.5 0.5 0.5 0.5 0.5 0.5 0.5];   % their images
 m = 0;
 vt = {'C','C','C','C','C','C','C','C','C','C','C','C'};
@@ -128,7 +128,7 @@ function f = DTLZ3_orig(x)
 %   This file is part of a collection of problems developed for
 %   derivative-free multiobjective optimization in
 %   A. L. Custódio, J. F. A. Madeira, A. I. F. Vaz, and L. N. Vicente,
-%   Direct Multisearch for Multiobjective Optimization, 2010.
+%   Direct Multisearch for Multiobjective Optimization, 2011.
 %
 %   Written by the authors in June 1, 2010.
 %

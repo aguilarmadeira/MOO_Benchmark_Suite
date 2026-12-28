@@ -1,0 +1,4 @@
+wfg4_d_8D: m = 13; reduction verified over 28561 distance vectors x 3 position vectors (min c = 0.0123); 28561 position vectors at d* written
+wfg4_k_8D: m = 13; reduction verified over 28561 distance vectors x 3 position vectors (min c = 0.0123); 28561 position vectors at d* written
+wfg4_dk_8D: m = 13; reduction verified over 28561 distance vectors x 3 position vectors (min c = 0.0123); 28561 position vectors at d* written
+exit code: 0

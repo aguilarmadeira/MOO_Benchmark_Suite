@@ -112,7 +112,7 @@ def main():
             % (ming, witness_err)
         )
 
-    knots = [8, 3, 5, 9]
+    knots = [5, 9, 7, 9]
     N = 12
 
     def grid(k):
@@ -140,7 +140,7 @@ def main():
         if sig not in groups or g < groups[sig][0]:
             groups[sig] = (g, ix)
 
-    assert len(groups) == 16493
+    assert len(groups) == 5172
     assert groups[Q(7, 5)][0] == 0
     assert min(g for g, ix in groups.values() if g) > 0
 

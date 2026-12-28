@@ -1,0 +1,5 @@
+wfg8_cd_8D: 40052 stored points, G in [0.0002742, 0.3503]; 313 position sums: random search improves G at 0; dominated by reserved Halton decision vectors: 0; dominated by another stored point: 0
+wfg8_ck_8D: 40052 stored points, G in [0.0002742, 0.3503]; 313 position sums: random search improves G at 0; dominated by reserved Halton decision vectors: 0; dominated by another stored point: 0
+wfg8_cdk_8D: 46276 stored points, G in [0.008965, 0.5779]; 297 position sums: random search improves G at 0; dominated by reserved Halton decision vectors: 0; dominated by another stored point: 0
+PASS (regression only): 3 numerical WFG8 references
+exit code: 0

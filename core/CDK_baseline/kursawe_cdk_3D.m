@@ -12,8 +12,8 @@ function PB = kursawe_cdk_3D()
 %
 lb = [-5.0 -5.0 -5.0];
 ub = [5.0 5.0 5.0];
-tk = [-1.0057155921353456 0.0; 0.15333333333333332 0.5; 0.23333333333333334 0.5];   % knots of T (rows: coordinates; working value for continuous, canonical u for finite)
-tv = [0.0 0.62704; 0.0 0.76704; 0.0 0.9070400000000001];   % their images
+tk = [2.7072599999999998; 0.68; 0.5133333333333333];   % knots of T (rows: coordinates; working value for continuous, canonical u for finite)
+tv = [0.0; 0.0; 0.0];   % their images
 m = 151;
 vt = {'C','K','D'};
 E = cell(1, 3);
@@ -118,7 +118,7 @@ function f = Kursawe_orig(x)
 %   This file is part of a collection of problems developed for
 %   derivative-free multiobjective optimization in
 %   A. L. Custódio, J. F. A. Madeira, A. I. F. Vaz, and L. N. Vicente,
-%   Direct Multisearch for Multiobjective Optimization, 2010.
+%   Direct Multisearch for Multiobjective Optimization, 2011.
 %
 %   Written by the authors in June 1, 2010.
 %

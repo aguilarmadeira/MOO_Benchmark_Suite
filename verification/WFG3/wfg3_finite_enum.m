@@ -1,6 +1,6 @@
 function wfg3_finite_enum(root, inst, out)
 % Independent enumeration of the image of a finite WFG3 instance (D, K, DK) through the PUBLIC wrapper only.
-% f depends on z only through x1(z1,z2), t(z3,z4) and g(z5..z8) (separate blocks; LEIA-ME WFG3, section 1).
+% f depends on z only through x1(z1,z2), t(z3,z4) and g(z5..z8) (separate blocks; docs/FRONTS_AND_WFG_AUDIT.md).
 %  A. positions fixed, all m^4 distance labels: g = f3 - min f3 (g = 0 is admissible), one realising label vector per g;
 %  B. distances at a g = 0 vector, all m^2 labels of (z1,z2): x1 = f1;
 %  C. distances at the largest g, all m^2 labels of (z3,z4): t from f1 = x1 + g(1 + x1(2t-1)) (x1 > 0 chosen);

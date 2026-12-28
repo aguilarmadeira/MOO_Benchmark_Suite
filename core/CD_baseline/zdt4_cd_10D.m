@@ -12,7 +12,7 @@ function PB = zdt4_cd_10D()
 %
 lb = [0.0 -5.0 -5.0 -5.0 -5.0 -5.0 -5.0 -5.0 -5.0 -5.0];
 ub = [1.0 5.0 5.0 5.0 5.0 5.0 5.0 5.0 5.0 5.0];
-tk = [NaN 0.25 1.2846364883401922 0.8125 -3.3079561042524004 0.3125 2.0253772290809335 0.25 -1.085733882030179 0.75];   % knots of T: working value for continuous coordinates, canonical u for finite ones (NaN: affine)
+tk = [NaN 0.6875 -2.28658 0.375 -1.3772699999999998 0.625 2.21955 0.75 2.6027299999999993 0.5625];   % knots of T: working value for continuous coordinates, canonical u for finite ones (NaN: affine)
 tv = [NaN 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0];   % their images
 m = 17;
 vt = {'C','D','C','D','C','D','C','D','C','D'};
@@ -126,7 +126,7 @@ function f = ZDT4_orig(x)
 %   This file is part of a collection of problems developed for
 %   derivative-free multiobjective optimization in
 %   A. L. Custódio, J. F. A. Madeira, A. I. F. Vaz, and L. N. Vicente,
-%   Direct Multisearch for Multiobjective Optimization, 2010.
+%   Direct Multisearch for Multiobjective Optimization, 2011.
 %
 %   Written by the authors in June 1, 2010.
 %   Adapted to MATLAB format in November 2025.

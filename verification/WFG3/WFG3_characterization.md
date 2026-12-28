@@ -2,7 +2,7 @@
 
 This note proves the front used for the C, CD, CK and CDK instances of WFG3, with S = (2, 4, 6), four position variables and four distance variables.
 
-H. Ishibuchi, H. Masuda and Y. Nojima gave an equivalent characterisation, including the nondegenerate part, in *Pareto Fronts of Many-Objective Degenerate Test Problems*, IEEE Trans. Evol. Comput. 20(5):807–813, 2016, doi:10.1109/TEVC.2015.2505784, equation (25). The proof below is a derivation in the variables of this suite and claims no novelty for the continuous case.
+H. Ishibuchi, H. Masuda and Y. Nojima gave an equivalent characterisation, including the nondegenerate part, in *Pareto Fronts of Many-Objective Degenerate Test Problems*, IEEE Trans. Evol. Comput. 20(5):807–813, 2016, doi:10.1109/TEVC.2015.2505784. The proof below is a derivation in the variables of this suite and claims no novelty for the continuous case.
 
 ## 1. Reduced formulation
 

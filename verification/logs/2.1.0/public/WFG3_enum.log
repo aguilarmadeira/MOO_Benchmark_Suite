@@ -1,0 +1,4 @@
+The three instances were run in separate processes. The one of wfg3_d_8D was stopped after the candidates were written, before its summary line; the file has 698125 vectors.
+wfg3_k_8D: m = 13, |X1| = 25, |T| = 25, |G| = 1117, 698125 candidate vectors evaluated by the wrapper
+wfg3_dk_8D: m = 13, |X1| = 25, |T| = 25, |G| = 1117, 698125 candidate vectors evaluated by the wrapper
+exit code: 0

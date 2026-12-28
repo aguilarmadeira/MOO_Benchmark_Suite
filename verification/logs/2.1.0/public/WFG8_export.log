@@ -1,0 +1,7 @@
+wfg8_d_8D: nodes and 2000 sample vectors written; position-sum reduction: max |g(p,d) - g(p',d)| = 1.33e-15
+wfg8_k_8D: nodes and 2000 sample vectors written; position-sum reduction: max |g(p,d) - g(p',d)| = 1.55e-15
+wfg8_dk_8D: nodes and 2000 sample vectors written; position-sum reduction: max |g(p,d) - g(p',d)| = 4.44e-16
+wfg8_cd_8D: finite-coordinate nodes written
+wfg8_ck_8D: finite-coordinate nodes written
+wfg8_cdk_8D: finite-coordinate nodes written
+exit code: 0
